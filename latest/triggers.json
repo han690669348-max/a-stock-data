@@ -1,14 +1,33 @@
 {
-  "trade_date": "20261130",
-  "market_regime": "RISK_ON_ROTATION",
-  "max_total_position": 0.7,
+  "trade_date": "20261201",
+  "market_regime": "NEUTRAL",
+  "max_total_position": 0.5,
   "A1": [
     {
-      "股票代码": "600183",
-      "名称": "生益科技",
-      "reference_close": 74.84,
-      "reference_high": 74.84,
-      "reference_low": 68.8,
+      "股票代码": "600549",
+      "名称": "厦门钨业",
+      "reference_close": 37.57,
+      "reference_high": 38.21,
+      "reference_low": 33.88,
+      "score": 13,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "002579",
+      "名称": "中京电子",
+      "reference_close": 20.7,
+      "reference_high": 20.8,
+      "reference_low": 19.26,
       "score": 12,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -23,30 +42,11 @@
       ]
     },
     {
-      "股票代码": "000530",
-      "名称": "冰山冷热",
-      "reference_close": 15.98,
-      "reference_high": 16.6,
-      "reference_low": 14.04,
-      "score": 12,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "603986",
-      "名称": "兆易创新",
-      "reference_close": 239.07,
-      "reference_high": 239.07,
-      "reference_low": 222.34,
+      "股票代码": "600111",
+      "名称": "北方稀土",
+      "reference_close": 35.83,
+      "reference_high": 35.83,
+      "reference_low": 32.03,
       "score": 11,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -61,12 +61,12 @@
       ]
     },
     {
-      "股票代码": "002463",
-      "名称": "沪电股份",
-      "reference_close": 95.9,
-      "reference_high": 95.91,
-      "reference_low": 87.88,
-      "score": 11,
+      "股票代码": "000823",
+      "名称": "超声电子",
+      "reference_close": 24.24,
+      "reference_high": 24.24,
+      "reference_low": 21.16,
+      "score": 9,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -80,12 +80,12 @@
       ]
     },
     {
-      "股票代码": "001309",
-      "名称": "德明利",
-      "reference_close": 190.77,
-      "reference_high": 190.77,
-      "reference_low": 179.2,
-      "score": 11,
+      "股票代码": "002281",
+      "名称": "光迅科技",
+      "reference_close": 105.34,
+      "reference_high": 105.34,
+      "reference_low": 101.0,
+      "score": 9,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -101,11 +101,49 @@
   ],
   "A2": [
     {
-      "股票代码": "000725",
-      "名称": "京东方Ａ",
-      "reference_close": 4.76,
-      "reference_high": 4.79,
-      "reference_low": 4.61,
+      "股票代码": "605488",
+      "名称": "福莱新材",
+      "reference_close": 55.53,
+      "reference_high": 59.54,
+      "reference_low": 51.33,
+      "score": 7,
+      "trigger": [
+        "必须先出现从弱转强，而不是因为板块概念直接买入",
+        "前30分钟相对指数由负转正",
+        "重新站回前一日收盘附近并出现承接",
+        "对应主线核心风向标同步转强"
+      ],
+      "invalidation": [
+        "继续DAY_UNDERPERFORM",
+        "冲高再次形成SPIKE_FADE",
+        "板块核心风向标继续走弱"
+      ]
+    },
+    {
+      "股票代码": "601869",
+      "名称": "长飞光纤",
+      "reference_close": 257.1,
+      "reference_high": 267.1,
+      "reference_low": 250.1,
+      "score": 7,
+      "trigger": [
+        "必须先出现从弱转强，而不是因为板块概念直接买入",
+        "前30分钟相对指数由负转正",
+        "重新站回前一日收盘附近并出现承接",
+        "对应主线核心风向标同步转强"
+      ],
+      "invalidation": [
+        "继续DAY_UNDERPERFORM",
+        "冲高再次形成SPIKE_FADE",
+        "板块核心风向标继续走弱"
+      ]
+    },
+    {
+      "股票代码": "002384",
+      "名称": "东山精密",
+      "reference_close": 88.19,
+      "reference_high": 90.99,
+      "reference_low": 86.0,
       "score": 6,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
@@ -120,30 +158,11 @@
       ]
     },
     {
-      "股票代码": "601288",
-      "名称": "农业银行",
-      "reference_close": 7.69,
-      "reference_high": 7.88,
-      "reference_low": 7.56,
-      "score": 5,
-      "trigger": [
-        "必须先出现从弱转强，而不是因为板块概念直接买入",
-        "前30分钟相对指数由负转正",
-        "重新站回前一日收盘附近并出现承接",
-        "对应主线核心风向标同步转强"
-      ],
-      "invalidation": [
-        "继续DAY_UNDERPERFORM",
-        "冲高再次形成SPIKE_FADE",
-        "板块核心风向标继续走弱"
-      ]
-    },
-    {
-      "股票代码": "601398",
-      "名称": "工商银行",
-      "reference_close": 9.0,
-      "reference_high": 9.13,
-      "reference_low": 8.88,
+      "股票代码": "603986",
+      "名称": "兆易创新",
+      "reference_close": 242.63,
+      "reference_high": 252.49,
+      "reference_low": 239.09,
       "score": 4,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
@@ -158,11 +177,11 @@
       ]
     },
     {
-      "股票代码": "600900",
-      "名称": "长江电力",
-      "reference_close": 31.03,
-      "reference_high": 31.22,
-      "reference_low": 30.7,
+      "股票代码": "600584",
+      "名称": "长电科技",
+      "reference_close": 59.52,
+      "reference_high": 60.84,
+      "reference_low": 58.0,
       "score": 4,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",

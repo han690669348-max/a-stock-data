@@ -2,36 +2,67 @@
   "status": "SUCCESS",
   "schema_version": "public-morning-baseline-1.0",
   "morning_contract_version": "1.0",
-  "trade_date": "20261201",
-  "published_at": "2026-12-01T19:00:54.401233+08:00",
+  "trade_date": "20261202",
+  "published_at": "2026-12-02T18:08:55.001414+08:00",
   "market": {
-    "regime": "RISK_OFF",
-    "position_cap_pct": 0,
+    "regime": "RISK_ON_ROTATION",
+    "position_cap_pct": 40,
     "source": "FINAL_ARBITER_V1_1"
   },
   "A1": [
     {
-      "code": "600111",
-      "name": "北方稀土",
+      "code": "600410",
+      "name": "华胜天成",
+      "tier": "TIER_S",
+      "score": 86,
+      "confidence": 76,
+      "theme": "软件和信息技术服务",
+      "trigger": "次日前30分钟保持相对强势，第一次回踩有连续5分钟承接，并重新转强；软件核心同步稳定。",
+      "invalidation": "回踩后持续走弱、无法修复，或软件核心同步转弱。",
+      "forbidden": "禁止高开直线拉升时追买，禁止将封板强度直接当作次日买点。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 26.18,
+          "source": "TUSHARE_DAILY_CLOSE@20261202"
+        },
+        "day_high": {
+          "value": 26.18,
+          "source": "intraday_structure.csv@20261202"
+        },
+        "day_low": {
+          "value": 23.86,
+          "source": "intraday_structure.csv@20261202"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
       "tier": "TIER_A",
       "score": 82,
       "confidence": 72,
-      "theme": "稀土及小金属",
-      "trigger": "前30分钟保持相对强势，开板后第一次回踩获得承接并重新走强，同时厦门钨业等方向核心保持同步。",
-      "invalidation": "开板后连续走弱，无法重新站回昨日收盘，且同方向核心同步转弱。",
-      "forbidden": "禁止一字板无换手机会时追单；禁止高开后承接未形成就追涨。",
+      "theme": "软件和信息技术服务",
+      "trigger": "充分换手后，第一次回踩有5分钟承接并重新转强，同时华胜天成及软件板块保持强势。",
+      "invalidation": "开板后连续下行、反抽无力，或高位连板群体明显兑现。",
+      "forbidden": "禁止无换手追板，禁止因连板高度直接加仓。",
       "reference_prices": {
         "previous_close": {
-          "value": 35.83,
-          "source": "TUSHARE_DAILY_CLOSE@20261201"
+          "value": 30.7,
+          "source": "TUSHARE_DAILY_CLOSE@20261202"
         },
         "day_high": {
-          "value": 35.83,
-          "source": "intraday_structure.csv@20261201"
+          "value": 30.7,
+          "source": "intraday_structure.csv@20261202"
         },
         "day_low": {
-          "value": 32.03,
-          "source": "intraday_structure.csv@20261201"
+          "value": 28.86,
+          "source": "intraday_structure.csv@20261202"
         }
       },
       "provenance": {
@@ -42,58 +73,27 @@
       }
     },
     {
-      "code": "600549",
-      "name": "厦门钨业",
+      "code": "601869",
+      "name": "长飞光纤",
       "tier": "TIER_A",
-      "score": 80,
-      "confidence": 70,
-      "theme": "稀土及小金属",
-      "trigger": "前30分钟相对强势，第一次回踩企稳后重新走强，且北方稀土及小金属方向保持承接。",
-      "invalidation": "跌破昨日收盘后无法收回，或回踩持续放量走弱且方向核心同步转弱。",
-      "forbidden": "禁止忽视炸板风险追逐快速拉升；禁止板块失去同步时单独追高。",
+      "score": 77,
+      "confidence": 67,
+      "theme": "光纤光缆",
+      "trigger": "前30分钟保持相对强势，第一次回踩企稳后5分钟结构重新向上，亨通光电同步改善。",
+      "invalidation": "回踩承接失败并持续走弱，或光纤方向无法形成同步。",
+      "forbidden": "禁止高开缩量直线冲高追买。",
       "reference_prices": {
         "previous_close": {
-          "value": 37.57,
-          "source": "TUSHARE_DAILY_CLOSE@20261201"
+          "value": 282.81,
+          "source": "TUSHARE_DAILY_CLOSE@20261202"
         },
         "day_high": {
-          "value": 38.21,
-          "source": "intraday_structure.csv@20261201"
+          "value": 282.81,
+          "source": "intraday_structure.csv@20261202"
         },
         "day_low": {
-          "value": 33.88,
-          "source": "intraday_structure.csv@20261201"
-        }
-      },
-      "provenance": {
-        "membership": "FINAL_ARBITER_V1_1",
-        "tier": "FINAL_ARBITER_V1_1",
-        "execution_conditions": "TERRA_V2_INHERITED",
-        "reference_prices": "PYTHON_VERIFIED"
-      }
-    },
-    {
-      "code": "000823",
-      "name": "超声电子",
-      "tier": "TIER_A",
-      "score": 70,
-      "confidence": 61,
-      "theme": "电子元件及PCB局部修复",
-      "trigger": "开板后形成充分换手，第一次回踩企稳并重新走强，同时中京电子等局部强势股保持承接。",
-      "invalidation": "开板后连续下行，无法重新站回昨日收盘，或放量反抽反复失败。",
-      "forbidden": "禁止无换手追一字板；禁止高换手分歧扩大时追涨。",
-      "reference_prices": {
-        "previous_close": {
-          "value": 24.24,
-          "source": "TUSHARE_DAILY_CLOSE@20261201"
-        },
-        "day_high": {
-          "value": 24.24,
-          "source": "intraday_structure.csv@20261201"
-        },
-        "day_low": {
-          "value": 21.16,
-          "source": "intraday_structure.csv@20261201"
+          "value": 262.01,
+          "source": "intraday_structure.csv@20261202"
         }
       },
       "provenance": {
@@ -107,26 +107,26 @@
   "A2": [],
   "observe": [
     {
-      "code": "002579",
-      "name": "中京电子",
+      "code": "000988",
+      "name": "华工科技",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "002281",
-      "name": "光迅科技",
+      "code": "600601",
+      "name": "方正科技",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "002384",
-      "name": "东山精密",
+      "code": "002436",
+      "name": "兴森科技",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "603986",
-      "name": "兆易创新",
+      "code": "600487",
+      "name": "亨通光电",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     }
@@ -135,202 +135,173 @@
     "emotion": [
       {
         "rank": 1,
-        "name": "小金属及稀土磁材",
-        "confidence": 84,
-        "thesis": "午后涨停扩散集中，既有高成交核心，也有磁材方向跟随。",
+        "name": "IT服务与软件开发",
+        "confidence": 92,
+        "thesis": "涨停扩散和连板高度均集中于软件相关行业。",
         "evidence": [
-          "供应商小金属行业4只涨停，金属新材3只涨停",
-          "北方稀土、中国稀土、盛和资源和中稀有色均于午后首次封板",
-          "北方稀土当日成交约38亿元，封板后无炸板"
+          "IT服务Ⅱ13只涨停，软件开发6只涨停",
+          "拓维信息5连板、常山北明5连板",
+          "华胜天成成交约96亿元、换手率约35.3%"
         ],
-        "risk": "多数涨停集中在午后，次日需要验证是否有持续承接；厦门钨业两次炸板。"
+        "risk": "软件开发有3只炸板；绿盟科技9次炸板，拓维信息高位连板面临兑现。"
       },
       {
         "rank": 2,
-        "name": "通信设备",
-        "confidence": 71,
-        "thesis": "连板和高成交个股带动短线情绪，但板块内部兑现明显。",
+        "name": "通信设备与元件",
+        "confidence": 78,
+        "thesis": "局部情绪扩散明显，但不能直接等同于整个光模块或PCB方向同步走强。",
         "evidence": [
-          "通信设备行业3只涨停、3只炸板",
-          "光迅科技成交约61亿元，3连板，但当日开板6次",
-          "神宇股份20%涨停"
+          "通信设备和元件行业各有4只涨停",
+          "光迅科技4连板，兴森科技和方正科技涨停",
+          "烽火通信、深南电路均有炸板"
         ],
-        "risk": "高成交光模块核心同步下跌，不能把个别连板等同于板块整体强势。"
-      },
-      {
-        "rank": 3,
-        "name": "汽车零部件",
-        "confidence": 65,
-        "thesis": "涨停数量和连板表现有扩散，但分歧很大。",
-        "evidence": [
-          "供应商汽车零部行业4只涨停",
-          "北特科技、华懋科技均为3连板",
-          "光洋股份炸板，克来机电跌停"
-        ],
-        "risk": "北特科技当日开板52次，同方向涨停与跌停并存。"
-      },
-      {
-        "rank": 4,
-        "name": "化学制品",
-        "confidence": 60,
-        "thesis": "涨停数量较多，但现有数据不足以确认高成交核心及板块同步承接。",
-        "evidence": [
-          "供应商化学制品行业4只涨停",
-          "蔚蓝生物3连板，红宝丽成交约11.8亿元"
-        ],
-        "risk": "缺少足够的高成交核心五分钟结构，不能仅凭涨停数量认定交易主线。"
+        "risk": "高成交硬件核心分化，部分强势股多次开板。"
       }
     ],
     "trading": [
       {
         "rank": 1,
-        "name": "稀土及小金属",
-        "confidence": 64,
-        "thesis": "当前最有条件进入次日交易验证的方向：高成交核心午后同步走强，短线情绪扩散和相对强度互相印证，但样本与持续性仍有限。",
+        "name": "软件和信息技术服务",
+        "confidence": 73,
+        "thesis": "高成交核心、行业同步与相对强度共振，是当前最值得次日验证的交易方向；交易机会仍取决于回踩承接而非追涨。",
         "evidence": [
-          "北方稀土、厦门钨业分别成交约38亿元和37亿元，均有五分钟回升及趋势向上结构",
-          "厦门钨业尾段相对上证指数强势，北方稀土午后封板",
-          "有色冶炼Top100样本5只中4只上涨，两个有结构信号的样本均为趋势向上",
-          "稀土永磁历史概念快照交叉的Top100样本3只均上涨，两个有五分钟数据的样本盘中相对强势"
+          "行业Top100样本10只全部上涨，5只结构信号股相对强度均为正，行业状态为STRONG",
+          "华胜天成、拓维信息均放量涨停，5分钟结构为回落修复并趋势向上",
+          "绿盟科技尾段相对强势；润和软件虽显著跑赢基准，但尾段走弱"
         ],
-        "risk": "有色冶炼结构信号仅2只，概念成员快照时效未核实；午后集中拉升可能带来次日高开兑现，须等待开盘承接和同向确认。"
+        "risk": "拓维信息已5连板，华胜天成换手较高；封板后的平稳不能替代次日真实承接验证。"
       }
     ],
     "watch": [
       {
         "rank": 1,
-        "name": "电子元件及PCB局部修复",
-        "confidence": 59,
-        "thesis": "超声电子和中京电子展现局部承接，但高成交PCB核心尚未同步修复。",
+        "name": "光纤光缆",
+        "confidence": 62,
+        "thesis": "长飞光纤和亨通光电表现较强，但样本有限且后者尾段走弱，暂不确认独立交易主线。",
         "evidence": [
-          "超声电子涨停，中京电子收盘接近日内高位，均呈盘中相对强势",
-          "东山精密尾段相对深成指强势",
-          "供应商概念快照中的PCB Top100交叉样本18只中12只上涨，但成员时效未核实"
+          "Top100样本3只上涨，2只有结构信号且日内相对强度均为正",
+          "长飞光纤午后涨停，亨通光电日内跑赢指数但尾段回落"
         ],
-        "risk": "服务器PCB高成交核心样本3只中仅1只上涨，沪电股份和胜宏科技趋势向下；超声电子换手率约36%，分歧较大。"
+        "risk": "板块信号样本仅2只，光模块大成交核心表现偏弱。"
       },
       {
         "rank": 2,
-        "name": "存储",
-        "confidence": 48,
-        "thesis": "高成交核心存在局部相对强度，但冲高回落和内部弱锚并存。",
+        "name": "PCB及元件",
+        "confidence": 58,
+        "thesis": "涨停个股与部分高成交成员仍有强度，但核心尾段兑现，需观察能否重新同步。",
         "evidence": [
-          "存储高成交样本3只中2只上涨",
-          "兆易创新成交约140亿元、收涨1.49%，长鑫科技盘中相对科创50较强"
+          "兴森科技和方正科技涨停",
+          "胜宏科技、沪电股份和生益科技均有尾段走弱",
+          "PCB主数据样本3只均上涨，但仅2只日内相对强度为正"
         ],
-        "risk": "兆易创新冲高回落，德明利收盘接近日内低位；概念快照交叉的存储芯片样本25只中仅7只上涨，成员时效未核实。"
+        "risk": "东山精密冲高回落且尾段跑输基准；历史概念成员快照时效未核实。"
       }
     ],
     "weak": [
       {
         "rank": 1,
-        "name": "CPO及光模块高成交核心",
-        "confidence": 91,
-        "thesis": "核心同步下跌、趋势走弱，个别强势股不能代表整体修复。",
+        "name": "光模块与CPO高成交核心",
+        "confidence": 80,
+        "thesis": "局部涨停不能掩盖大成交核心承接偏弱和板块内部明显分化。",
         "evidence": [
-          "服务器CPO样本5只全部下跌且全部趋势向下",
-          "中际旭创、新易盛分别下跌7.02%和8.10%，成交额位列全市场前二",
-          "新易盛和天孚通信尾段偏弱"
+          "新易盛、中际旭创收盘接近日内低位并冲高回落，中际旭创趋势向下",
+          "光模块4只信号股中3只日内相对强度为负，3只为弱锚",
+          "CPO信号股3只为弱锚，平均日内和尾段相对强度均为负"
         ],
-        "risk": "光迅科技3连板与高成交核心走弱并存，方向内部严重分化，反弹可能面临兑现。"
+        "risk": "该判断针对高成交核心，不代表所有通信设备或光纤股同步走弱。"
       },
       {
         "rank": 2,
-        "name": "软件及信息技术服务",
-        "confidence": 83,
-        "thesis": "高成交核心冲高回落，板块宽度和相对强度均偏弱。",
+        "name": "存储",
+        "confidence": 72,
+        "thesis": "样本虽全部上涨，但高成交核心日内相对强度普遍偏弱。",
         "evidence": [
-          "服务器软件行业状态为FADING，8只Top100样本中3只上涨",
-          "5只有结构信号的样本中3只趋势向下、3只为弱锚",
-          "华胜天成成交约118亿元，炸板后尾段下跌，收盘接近日内低位"
+          "3只信号股日内相对强度均为负",
+          "长鑫科技收盘接近低位且趋势向下，兆易创新冲高回落并尾段走弱"
         ],
-        "risk": "拓维信息等个股仍有连板，不宜将所有软件股视为同步下跌；整体修复仍需高成交核心确认。"
+        "risk": "仅基于所提供的3只信号样本，不代表全部存储产业链。"
       },
       {
         "rank": 3,
-        "name": "PCB高成交核心",
-        "confidence": 75,
-        "thesis": "服务器选取的PCB核心样本偏弱，与局部电子元件强势形成明显分化。",
+        "name": "AI硬件高成交核心",
+        "confidence": 76,
+        "thesis": "高成交核心同步跑输基准，尾段也相对偏弱。",
         "evidence": [
-          "PCB核心样本平均下跌3.64%，3只中2只趋势向下",
-          "沪电股份收跌5.90%，收盘接近日内低位"
+          "新易盛、东山精密、中际旭创均为弱锚",
+          "3只样本日内相对强度均为负，平均尾段相对强度为负"
         ],
-        "risk": "更宽的历史概念快照交叉样本存在不少上涨个股，不能将核心样本弱势直接外推至全部PCB成员。"
-      },
-      {
-        "rank": 4,
-        "name": "专用设备制造",
-        "confidence": 66,
-        "thesis": "高成交样本上涨比例低，已采集的结构信号偏弱。",
-        "evidence": [
-          "7只Top100行业样本中仅2只上涨",
-          "华海清科下跌7.48%，盘中和尾段均相对科创50偏弱"
-        ],
-        "risk": "行业仅1只有结构信号，不能据此推断全部个股的五分钟走势。"
+        "risk": "与光模块及CPO样本存在重叠，不能视为独立资金流出统计。"
       }
     ]
   },
   "B": [
     {
-      "code": "600111",
-      "name": "北方稀土",
-      "role": "稀土方向强势风向标",
+      "code": "600410",
+      "name": "华胜天成",
+      "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "600549",
-      "name": "厦门钨业",
-      "role": "小金属午后强势风向标",
+      "code": "002261",
+      "name": "拓维信息",
+      "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "002281",
-      "name": "光迅科技",
-      "role": "通信设备连板风向标",
+      "code": "300369",
+      "name": "绿盟科技",
+      "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "000823",
-      "name": "超声电子",
-      "role": "高换手电子元件风向标",
+      "code": "688256",
+      "name": "寒武纪",
+      "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "002579",
-      "name": "中京电子",
-      "role": "电子局部修复风向标",
+      "code": "601869",
+      "name": "长飞光纤",
+      "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "300308",
-      "name": "中际旭创",
-      "role": "光模块高成交弱锚",
+      "code": "600487",
+      "name": "亨通光电",
+      "role": "CONFIRM",
       "windvane_score": null,
       "source": null
     },
     {
       "code": "300502",
       "name": "新易盛",
-      "role": "光模块尾盘弱势风向标",
+      "role": "WEAK_ANCHOR",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "600410",
-      "name": "华胜天成",
-      "role": "软件高成交兑现风向标",
+      "code": "300308",
+      "name": "中际旭创",
+      "role": "WEAK_ANCHOR",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "300750",
-      "name": "宁德时代",
-      "role": "创业板高成交相对强势风向标",
+      "code": "002384",
+      "name": "东山精密",
+      "role": "WEAK_ANCHOR",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "role": "WEAK_ANCHOR",
       "windvane_score": null,
       "source": null
     }
@@ -342,34 +313,33 @@
     "source": "PRIVATE_SERVER_ONLY"
   },
   "next_day_checks": [
-    "观察指数前30分钟及午后五分钟结构，尤其创业板指能否止跌并保持回升。",
-    "观察涨停、炸板和跌停变化，以及高位连板股是否出现集中兑现。",
-    "核验北方稀土、厦门钨业及小金属方向是否同步承接，避免午后突击后的高开追涨。",
-    "观察中际旭创、新易盛、华胜天成等高成交弱锚能否止跌；若继续同步走弱，降低风险暴露。",
-    "观察电子元件强势股与PCB高成交核心是否形成同步修复，而非仅有个股反抽。",
-    "海外风向标等待次日09:00可靠增量；账户未连接前不生成A2。",
-    "总仓位上限为0%，保持防御，不新增风险敞口。"
+    "观察指数前30分钟与午后5分钟结构，确认尾段回落是否延续。",
+    "核验软件核心回踩承接和板块同步，不以涨停数量单独决定仓位。",
+    "观察拓维信息等高位连板的换手和兑现，以及华胜天成高换手后的承接。",
+    "比较长飞光纤、亨通光电与光模块大成交核心，确认局部强势能否扩散。",
+    "观察PCB大成交核心能否修复尾段弱势；若核心继续分化，降低执行预期。",
+    "海外信息等待次日09:00增量，账户未接入前不生成A2。"
   ],
   "decision_state": {
     "consensus": [
       {
         "type": "stock",
-        "code": "600111",
-        "name": "北方稀土",
+        "code": "600410",
+        "name": "华胜天成",
+        "tier": "TIER_S",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP"
+      },
+      {
+        "type": "stock",
+        "code": "002261",
+        "name": "拓维信息",
         "tier": "TIER_A",
         "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
       },
       {
         "type": "stock",
-        "code": "600549",
-        "name": "厦门钨业",
-        "tier": "TIER_A",
-        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
-      },
-      {
-        "type": "stock",
-        "code": "000823",
-        "name": "超声电子",
+        "code": "601869",
+        "name": "长飞光纤",
         "tier": "TIER_A",
         "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
       }
@@ -377,33 +347,27 @@
     "disagreement": [
       {
         "type": "stock",
-        "code": "002579",
-        "name": "中京电子",
+        "code": "000988",
+        "name": "华工科技",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "002281",
-        "name": "光迅科技",
+        "code": "600601",
+        "name": "方正科技",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "002384",
-        "name": "东山精密",
+        "code": "002436",
+        "name": "兴森科技",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "603986",
-        "name": "兆易创新",
+        "code": "600487",
+        "name": "亨通光电",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
-      },
-      {
-        "type": "market_regime",
-        "rule": "NEUTRAL",
-        "researcher": "RISK_OFF",
-        "reviewer": "UNCERTAIN"
       }
     ],
     "uncertainty": []

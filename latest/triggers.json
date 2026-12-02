@@ -1,33 +1,14 @@
 {
-  "trade_date": "20261201",
-  "market_regime": "NEUTRAL",
-  "max_total_position": 0.5,
+  "trade_date": "20261202",
+  "market_regime": "RISK_ON_ROTATION",
+  "max_total_position": 0.7,
   "A1": [
     {
-      "股票代码": "600549",
-      "名称": "厦门钨业",
-      "reference_close": 37.57,
-      "reference_high": 38.21,
-      "reference_low": 33.88,
-      "score": 13,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "002579",
-      "名称": "中京电子",
-      "reference_close": 20.7,
-      "reference_high": 20.8,
-      "reference_low": 19.26,
+      "股票代码": "600601",
+      "名称": "方正科技",
+      "reference_close": 9.85,
+      "reference_high": 9.85,
+      "reference_low": 9.07,
       "score": 12,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -42,50 +23,69 @@
       ]
     },
     {
-      "股票代码": "600111",
-      "名称": "北方稀土",
-      "reference_close": 35.83,
-      "reference_high": 35.83,
-      "reference_low": 32.03,
+      "股票代码": "000988",
+      "名称": "华工科技",
+      "reference_close": 79.11,
+      "reference_high": 79.11,
+      "reference_low": 73.0,
+      "score": 12,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "600410",
+      "名称": "华胜天成",
+      "reference_close": 26.18,
+      "reference_high": 26.18,
+      "reference_low": 23.86,
+      "score": 12,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "002261",
+      "名称": "拓维信息",
+      "reference_close": 30.7,
+      "reference_high": 30.7,
+      "reference_low": 28.86,
+      "score": 12,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "601869",
+      "名称": "长飞光纤",
+      "reference_close": 282.81,
+      "reference_high": 282.81,
+      "reference_low": 262.01,
       "score": 11,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "000823",
-      "名称": "超声电子",
-      "reference_close": 24.24,
-      "reference_high": 24.24,
-      "reference_low": 21.16,
-      "score": 9,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "002281",
-      "名称": "光迅科技",
-      "reference_close": 105.34,
-      "reference_high": 105.34,
-      "reference_low": 101.0,
-      "score": 9,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -101,11 +101,11 @@
   ],
   "A2": [
     {
-      "股票代码": "605488",
-      "名称": "福莱新材",
-      "reference_close": 55.53,
-      "reference_high": 59.54,
-      "reference_low": 51.33,
+      "股票代码": "000657",
+      "名称": "中钨高新",
+      "reference_close": 39.23,
+      "reference_high": 39.79,
+      "reference_low": 37.9,
       "score": 7,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
@@ -120,31 +120,50 @@
       ]
     },
     {
-      "股票代码": "601869",
-      "名称": "长飞光纤",
-      "reference_close": 257.1,
-      "reference_high": 267.1,
-      "reference_low": 250.1,
-      "score": 7,
-      "trigger": [
-        "必须先出现从弱转强，而不是因为板块概念直接买入",
-        "前30分钟相对指数由负转正",
-        "重新站回前一日收盘附近并出现承接",
-        "对应主线核心风向标同步转强"
-      ],
-      "invalidation": [
-        "继续DAY_UNDERPERFORM",
-        "冲高再次形成SPIKE_FADE",
-        "板块核心风向标继续走弱"
-      ]
-    },
-    {
-      "股票代码": "002384",
-      "名称": "东山精密",
-      "reference_close": 88.19,
-      "reference_high": 90.99,
-      "reference_low": 86.0,
+      "股票代码": "002242",
+      "名称": "九阳股份",
+      "reference_close": 41.1,
+      "reference_high": 42.66,
+      "reference_low": 38.9,
       "score": 6,
+      "trigger": [
+        "必须先出现从弱转强，而不是因为板块概念直接买入",
+        "前30分钟相对指数由负转正",
+        "重新站回前一日收盘附近并出现承接",
+        "对应主线核心风向标同步转强"
+      ],
+      "invalidation": [
+        "继续DAY_UNDERPERFORM",
+        "冲高再次形成SPIKE_FADE",
+        "板块核心风向标继续走弱"
+      ]
+    },
+    {
+      "股票代码": "600549",
+      "名称": "厦门钨业",
+      "reference_close": 36.19,
+      "reference_high": 36.8,
+      "reference_low": 34.8,
+      "score": 5,
+      "trigger": [
+        "必须先出现从弱转强，而不是因为板块概念直接买入",
+        "前30分钟相对指数由负转正",
+        "重新站回前一日收盘附近并出现承接",
+        "对应主线核心风向标同步转强"
+      ],
+      "invalidation": [
+        "继续DAY_UNDERPERFORM",
+        "冲高再次形成SPIKE_FADE",
+        "板块核心风向标继续走弱"
+      ]
+    },
+    {
+      "股票代码": "601899",
+      "名称": "紫金矿业",
+      "reference_close": 24.26,
+      "reference_high": 24.55,
+      "reference_low": 23.91,
+      "score": 4,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
         "前30分钟相对指数由负转正",
@@ -160,28 +179,9 @@
     {
       "股票代码": "603986",
       "名称": "兆易创新",
-      "reference_close": 242.63,
-      "reference_high": 252.49,
-      "reference_low": 239.09,
-      "score": 4,
-      "trigger": [
-        "必须先出现从弱转强，而不是因为板块概念直接买入",
-        "前30分钟相对指数由负转正",
-        "重新站回前一日收盘附近并出现承接",
-        "对应主线核心风向标同步转强"
-      ],
-      "invalidation": [
-        "继续DAY_UNDERPERFORM",
-        "冲高再次形成SPIKE_FADE",
-        "板块核心风向标继续走弱"
-      ]
-    },
-    {
-      "股票代码": "600584",
-      "名称": "长电科技",
-      "reference_close": 59.52,
-      "reference_high": 60.84,
-      "reference_low": 58.0,
+      "reference_close": 245.95,
+      "reference_high": 251.11,
+      "reference_low": 241.0,
       "score": 4,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",

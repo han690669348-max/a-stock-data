@@ -1,14 +1,33 @@
 {
-  "trade_date": "20261203",
-  "market_regime": "NEUTRAL",
-  "max_total_position": 0.5,
+  "trade_date": "20261204",
+  "market_regime": "RISK_OFF",
+  "max_total_position": 0.3,
   "A1": [
     {
-      "股票代码": "000062",
-      "名称": "深圳华强",
-      "reference_close": 26.09,
-      "reference_high": 26.09,
-      "reference_low": 23.11,
+      "股票代码": "600895",
+      "名称": "张江高科",
+      "reference_close": 31.42,
+      "reference_high": 31.42,
+      "reference_low": 27.83,
+      "score": 12,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "600839",
+      "名称": "四川长虹",
+      "reference_close": 8.6,
+      "reference_high": 8.6,
+      "reference_low": 7.52,
       "score": 12,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -25,48 +44,10 @@
     {
       "股票代码": "002131",
       "名称": "利欧股份",
-      "reference_close": 4.4,
-      "reference_high": 4.4,
-      "reference_low": 3.9,
-      "score": 9,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "002407",
-      "名称": "多氟多",
-      "reference_close": 23.74,
-      "reference_high": 23.74,
-      "reference_low": 21.65,
-      "score": 9,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "000530",
-      "名称": "冰山冷热",
-      "reference_close": 14.34,
-      "reference_high": 14.89,
-      "reference_low": 13.0,
-      "score": 9,
+      "reference_close": 4.59,
+      "reference_high": 4.7,
+      "reference_low": 4.31,
+      "score": 12,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -82,10 +63,29 @@
     {
       "股票代码": "000158",
       "名称": "常山北明",
-      "reference_close": 22.36,
-      "reference_high": 22.36,
-      "reference_low": 21.81,
-      "score": 7,
+      "reference_close": 24.19,
+      "reference_high": 24.48,
+      "reference_low": 22.6,
+      "score": 12,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "600519",
+      "名称": "贵州茅台",
+      "reference_close": 1513.0,
+      "reference_high": 1518.51,
+      "reference_low": 1472.8,
+      "score": 10,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -99,63 +99,5 @@
       ]
     }
   ],
-  "A2": [
-    {
-      "股票代码": "002384",
-      "名称": "东山精密",
-      "reference_close": 89.09,
-      "reference_high": 92.33,
-      "reference_low": 87.25,
-      "score": 4,
-      "trigger": [
-        "必须先出现从弱转强，而不是因为板块概念直接买入",
-        "前30分钟相对指数由负转正",
-        "重新站回前一日收盘附近并出现承接",
-        "对应主线核心风向标同步转强"
-      ],
-      "invalidation": [
-        "继续DAY_UNDERPERFORM",
-        "冲高再次形成SPIKE_FADE",
-        "板块核心风向标继续走弱"
-      ]
-    },
-    {
-      "股票代码": "002261",
-      "名称": "拓维信息",
-      "reference_close": 30.88,
-      "reference_high": 32.5,
-      "reference_low": 29.56,
-      "score": 4,
-      "trigger": [
-        "必须先出现从弱转强，而不是因为板块概念直接买入",
-        "前30分钟相对指数由负转正",
-        "重新站回前一日收盘附近并出现承接",
-        "对应主线核心风向标同步转强"
-      ],
-      "invalidation": [
-        "继续DAY_UNDERPERFORM",
-        "冲高再次形成SPIKE_FADE",
-        "板块核心风向标继续走弱"
-      ]
-    },
-    {
-      "股票代码": "002436",
-      "名称": "兴森科技",
-      "reference_close": 34.22,
-      "reference_high": 36.43,
-      "reference_low": 33.01,
-      "score": 4,
-      "trigger": [
-        "必须先出现从弱转强，而不是因为板块概念直接买入",
-        "前30分钟相对指数由负转正",
-        "重新站回前一日收盘附近并出现承接",
-        "对应主线核心风向标同步转强"
-      ],
-      "invalidation": [
-        "继续DAY_UNDERPERFORM",
-        "冲高再次形成SPIKE_FADE",
-        "板块核心风向标继续走弱"
-      ]
-    }
-  ]
+  "A2": []
 }

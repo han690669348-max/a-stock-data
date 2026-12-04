@@ -1,11 +1,11 @@
 {
-  "trade_date": "20261203",
-  "generated_at": "2026-12-03 18:57:50",
-  "regime": "NEUTRAL",
-  "regime_cn": "中性震荡",
-  "limit_up": 88,
+  "trade_date": "20261204",
+  "generated_at": "2026-12-04 18:05:35",
+  "regime": "RISK_OFF",
+  "regime_cn": "弱势",
+  "limit_up": 37,
   "broken_limit": 27,
-  "limit_down": 15,
-  "broken_ratio": 0.23478260869565218,
-  "max_total_position": 0.5
+  "limit_down": 57,
+  "broken_ratio": 0.421875,
+  "max_total_position": 0.3
 }

@@ -1,1 +1,2 @@
 ﻿股票代码,名称,最新价,涨跌幅,成交额,labels,day_rs_pct,late_rs_pct,rs_labels,core_pool,a2_score
+000158,常山北明,23.72,-1.943,7720193232.0,LATE_STRENGTH,1.1643740106816125,1.4821022427603303,DAY_OUTPERFORM|LATE_OUTPERFORM,False,6

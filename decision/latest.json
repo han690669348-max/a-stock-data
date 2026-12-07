@@ -2,8 +2,8 @@
   "status": "SUCCESS",
   "schema_version": "public-morning-baseline-1.0",
   "morning_contract_version": "1.0",
-  "trade_date": "20261204",
-  "published_at": "2026-12-04T18:09:13.818567+08:00",
+  "trade_date": "20261207",
+  "published_at": "2026-12-07T18:07:46.954893+08:00",
   "market": {
     "regime": "RISK_OFF",
     "position_cap_pct": 0,
@@ -11,27 +11,58 @@
   },
   "A1": [
     {
-      "code": "000158",
-      "name": "常山北明",
+      "code": "002065",
+      "name": "东华软件",
       "tier": "TIER_A",
       "score": 78,
       "confidence": 70,
-      "theme": "软件和信息技术服务",
-      "trigger": "市场及软件核心先止跌，前30分钟保持相对强势；回踩后重新站回昨日收盘并经5分钟承接确认。",
-      "invalidation": "跌破昨日低点后不能收回，或反弹持续弱于指数且软件核心同步走弱。",
-      "forbidden": "禁止在大盘加速下跌时抢开盘或追逐急拉。",
+      "theme": "软件和信息技术服务业",
+      "trigger": "开盘分歧后重新站回昨日收盘，首次回踩不再失守，软件核心同步企稳。",
+      "invalidation": "反抽昨日收盘失败并转为连续走低，或板块强势股集中兑现。",
+      "forbidden": "禁止仅因昨日涨幅较大而追高，禁止把一次反抽视为承接确认。",
       "reference_prices": {
         "previous_close": {
-          "value": 24.19,
-          "source": "TUSHARE_DAILY_CLOSE@20261204"
+          "value": 7.99,
+          "source": "TUSHARE_DAILY_CLOSE@20261207"
         },
         "day_high": {
-          "value": 24.48,
-          "source": "intraday_structure.csv@20261204"
+          "value": 8.09,
+          "source": "intraday_structure.csv@20261207"
         },
         "day_low": {
-          "value": 22.6,
-          "source": "intraday_structure.csv@20261204"
+          "value": 7.36,
+          "source": "intraday_structure.csv@20261207"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "002197",
+      "name": "证通电子",
+      "tier": "TIER_A",
+      "score": 73,
+      "confidence": 64,
+      "theme": "软件和信息技术服务业",
+      "trigger": "充分换手后第一次回踩有承接，5分钟低点不再下移，并与软件核心同步走强。",
+      "invalidation": "开盘冲高后连续回落，或跌破昨日收盘后无法收复。",
+      "forbidden": "禁止追逐高开加速；高振幅和高换手未消化时不参与。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 10.89,
+          "source": "TUSHARE_DAILY_CLOSE@20261207"
+        },
+        "day_high": {
+          "value": 10.89,
+          "source": "intraday_structure.csv@20261207"
+        },
+        "day_low": {
+          "value": 9.22,
+          "source": "intraday_structure.csv@20261207"
         }
       },
       "provenance": {
@@ -45,24 +76,24 @@
       "code": "600410",
       "name": "华胜天成",
       "tier": "TIER_B",
-      "score": 74,
-      "confidence": 64,
-      "theme": "软件和信息技术服务",
-      "trigger": "市场止跌且同方向核心同步稳定；开板换手后重新站回昨日收盘，第一次回踩有5分钟承接。",
-      "invalidation": "开板后持续低于昨日收盘，反抽无力且同方向核心转弱。",
-      "forbidden": "禁止一字板排队或高开加速追价，不因昨日封板直接买入。",
+      "score": 84,
+      "confidence": 76,
+      "theme": "软件和信息技术服务业",
+      "trigger": "前30分钟相对指数保持强势，第一次回踩获得承接并重新走强，同时软件高成交核心有同步表现。",
+      "invalidation": "回踩后持续失守昨日收盘且反抽无力，或板块核心同步转弱。",
+      "forbidden": "禁止高开急拉追价，禁止忽视高换手后的兑现。",
       "reference_prices": {
         "previous_close": {
-          "value": 27.5,
-          "source": "TUSHARE_DAILY_CLOSE@20261204"
+          "value": 28.49,
+          "source": "TUSHARE_DAILY_CLOSE@20261207"
         },
         "day_high": {
-          "value": 27.5,
-          "source": "intraday_structure.csv@20261204"
+          "value": 28.88,
+          "source": "intraday_structure.csv@20261207"
         },
         "day_low": {
-          "value": 25.02,
-          "source": "intraday_structure.csv@20261204"
+          "value": 26.85,
+          "source": "intraday_structure.csv@20261207"
         }
       },
       "provenance": {
@@ -73,27 +104,27 @@
       }
     },
     {
-      "code": "000066",
-      "name": "中国长城",
+      "code": "002261",
+      "name": "拓维信息",
       "tier": "TIER_B",
-      "score": 72,
-      "confidence": 63,
-      "theme": "计算机设备",
-      "trigger": "大盘止跌，软件及计算机设备核心同步稳定；换手后站回昨日收盘，第一次回踩不破并维持相对强势。",
-      "invalidation": "持续跌回昨日收盘下方，且反弹不能收复，同时核心群体转弱。",
-      "forbidden": "禁止一字板排队或高开无承接追价。",
+      "score": 82,
+      "confidence": 74,
+      "theme": "软件和信息技术服务业",
+      "trigger": "前30分钟保持相对强势，回踩企稳后5分钟结构再度抬高，且华胜天成等核心未明显走弱。",
+      "invalidation": "持续跌破昨日收盘且回抽不能收复，或出现连续走低。",
+      "forbidden": "禁止在板块分歧扩大时追逐单根急拉。",
       "reference_prices": {
         "previous_close": {
-          "value": 14.17,
-          "source": "TUSHARE_DAILY_CLOSE@20261204"
+          "value": 33.0,
+          "source": "TUSHARE_DAILY_CLOSE@20261207"
         },
         "day_high": {
-          "value": 14.17,
-          "source": "intraday_structure.csv@20261204"
+          "value": 33.43,
+          "source": "intraday_structure.csv@20261207"
         },
         "day_low": {
-          "value": 13.01,
-          "source": "intraday_structure.csv@20261204"
+          "value": 31.06,
+          "source": "intraday_structure.csv@20261207"
         }
       },
       "provenance": {
@@ -107,32 +138,26 @@
   "A2": [],
   "observe": [
     {
-      "code": "600839",
-      "name": "四川长虹",
+      "code": "002642",
+      "name": "荣联科技",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "002131",
-      "name": "利欧股份",
+      "code": "600809",
+      "name": "山西汾酒",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "002261",
-      "name": "拓维信息",
+      "code": "002268",
+      "name": "电科网安",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "600519",
-      "name": "贵州茅台",
-      "tier": "OBSERVE",
-      "reviewer_verdict": null
-    },
-    {
-      "code": "600895",
-      "name": "张江高科",
+      "code": "002086",
+      "name": "东方海洋",
       "tier": "OBSERVE",
       "reviewer_verdict": null
     }
@@ -141,99 +166,119 @@
     "emotion": [
       {
         "rank": 1,
-        "name": "计算机设备及软件服务",
-        "confidence": 84,
-        "thesis": "相关行业涨停集中，兼有连板和大成交核心，是当日最突出的局部情绪扩散方向。",
+        "name": "装修建材",
+        "confidence": 85,
+        "thesis": "按供应商行业口径，装修建材涨停数量居前，情绪扩散较明显。",
         "evidence": [
-          "IT服务Ⅱ、计算机设备和软件开发分别有3、3、2家涨停",
-          "格尔软件3连板，神州信息和电科网安均为2连板",
-          "华胜天成成交约115亿元、换手约38.6%，涨停但盘中4次炸板"
+          "装修建材涨停4家",
+          "北新建材午后封板，友邦吊顶炸板5次"
         ],
-        "risk": "荣联科技11次炸板、换手约45.7%；IT服务Ⅱ亦有2家跌停，情绪扩散不等于次日可交易主线。"
-      }
-    ],
-    "trading": [],
-    "watch": [
-      {
-        "rank": 1,
-        "name": "软件和信息技术服务",
-        "confidence": 67,
-        "thesis": "高成交样本逆势走强，部分核心具备日内修复结构，但同步性和次日承接尚待验证。",
-        "evidence": [
-          "Top100行业样本7只中6只上涨，6只有信号样本均为日内相对强势",
-          "常山北明回踩后修复并收近高位，华胜天成高成交涨停",
-          "拓维信息尾盘下跌2.38%，旋极信息尾盘下跌3.04%"
-        ],
-        "risk": "行业状态为DIVERGING；供应商国产软件板块指数下跌3.19%，不能将Top100样本代表全板块。核心高换手及连续偏离可能带来兑现。"
+        "risk": "高成交核心及完整5分钟板块同步证据不足，不能据此认定交易主线。"
       },
       {
         "rank": 2,
-        "name": "银行及防御消费",
-        "confidence": 52,
-        "thesis": "局部权重逆势，适合作为市场风险偏好的观察窗口，尚不能确认短线交易主线。",
+        "name": "IT服务与计算机设备",
+        "confidence": 80,
+        "thesis": "IT服务和计算机设备出现连板与高成交情绪扩散。",
         "evidence": [
-          "银行Top100样本4只均上涨，但缺少对应5分钟信号样本",
-          "贵州茅台上涨1.89%，收近高位并呈日内趋势向上结构"
+          "IT服务Ⅱ涨停3家，计算机设备涨停2家",
+          "神州信息和电科网安均为3连板",
+          "电科网安4次开板后封住，东华软件和中国长城收盘炸板"
         ],
-        "risk": "样本有限，银行缺乏5分钟结构验证；防御性走强不代表市场已止跌。"
+        "risk": "连板、高换手与炸板并存，次日存在分歧和兑现风险。"
+      },
+      {
+        "rank": 3,
+        "name": "酒类",
+        "confidence": 76,
+        "thesis": "非白酒涨停集中，白酒亦出现连板和大成交强势股。",
+        "evidence": [
+          "非白酒涨停3家",
+          "金徽酒2连板，山西汾酒上涨8.536%"
+        ],
+        "risk": "酒类高成交样本的完整5分钟信号有限，情绪扩散不等于交易主线确认。"
+      }
+    ],
+    "trading": [
+      {
+        "rank": 1,
+        "name": "软件和信息技术服务业高成交强势分支",
+        "confidence": 62,
+        "thesis": "高成交样本中存在多只相对强势核心和午后承接，具备次日条件验证价值，但尚非全行业普涨。",
+        "evidence": [
+          "Top100行业样本12只，上涨比例58.3%；8只有信号样本的日内相对强弱均为正",
+          "华胜天成成交126.5亿元，拓维信息成交89.1亿元，均收于日内区间偏高位置且尾段走强",
+          "东华软件、电科网安、证通电子提供强势个股呼应",
+          "行业状态为CONFIRMING"
+        ],
+        "risk": "结论仅针对高成交样本；延时供应商国产软件指数下跌2.53%，且概念成员时效未验证。高换手、炸板及硬件拖累可能令次日承接落空。"
+      }
+    ],
+    "watch": [
+      {
+        "rank": 1,
+        "name": "酒类",
+        "confidence": 69,
+        "thesis": "酒类高成交样本同步上涨，山西汾酒5分钟结构较强，但板块结构信号覆盖不足。",
+        "evidence": [
+          "酒、饮料和精制茶制造业Top100样本4只全部上涨",
+          "山西汾酒尾段走强、接近日内高点收盘",
+          "行业仅1只有结构信号，状态置信度不足"
+        ],
+        "risk": "不能由单只完整结构样本推断全板块承接；大涨后需验证次日回踩。"
+      },
+      {
+        "rank": 2,
+        "name": "AI芯片局部强势",
+        "confidence": 56,
+        "thesis": "摩尔线程和沐曦股份表现强于科创50，但尚不足以确认整个芯片方向同步转强。",
+        "evidence": [
+          "摩尔线程和沐曦股份均为日内及尾段相对强势",
+          "寒武纪冲高回落，接近日内低位收盘",
+          "电子设备制造业高成交样本上涨比例仅20.4%"
+        ],
+        "risk": "局部强股振幅大，同板块高成交核心分化明显。"
       }
     ],
     "weak": [
       {
         "rank": 1,
-        "name": "CPO及光模块",
-        "confidence": 94,
-        "thesis": "高成交核心同步转弱，冲高回落且尾盘承压。",
+        "name": "CPO与光模块",
+        "confidence": 91,
+        "thesis": "高成交核心集体走弱，尾段反弹未扭转日内下行结构。",
         "evidence": [
-          "光模块Top100样本4只全部下跌，4只结构均为TREND_DOWN，状态为FADING",
-          "中际旭创、新易盛分别下跌9.12%、8.24%，均收于日低",
-          "剑桥科技跌9.83%，尾盘弱于上证指数"
+          "CPO状态FADING，5只有信号样本均为弱势锚",
+          "光模块4只高成交样本全部下跌、全部为TREND_DOWN",
+          "中际旭创、新易盛分别下跌6.909%、8.076%"
         ],
-        "risk": "次日即使出现急跌反弹，也须区分止跌修复与趋势反转，避免抄底下跌核心。"
+        "risk": "个别股尾段修复不等于板块止跌，注意反抽后的再兑现。"
       },
       {
         "rank": 2,
-        "name": "PCB及AI硬件",
-        "confidence": 91,
-        "thesis": "高成交核心普遍走弱，板块同步和尾盘结构均不支持交易主线。",
+        "name": "PCB与AI硬件",
+        "confidence": 90,
+        "thesis": "高成交样本同步下跌，短线趋势和相对强度均弱。",
         "evidence": [
-          "PCB及AI硬件各自的3只信号样本均为TREND_DOWN，状态均为FADING",
-          "东山精密跌9.55%，生益科技跌8.20%，均收近当日低位"
+          "PCB和AI硬件样本均为FADING，各自3只样本全部下跌且均为TREND_DOWN",
+          "东山精密下跌9.593%，接近日内低点收盘",
+          "沪电股份下跌8.431%"
         ],
-        "risk": "高成交下跌核心仍有抛压；两个方向存在成分重叠，不应重复计算资金。"
+        "risk": "题材样本存在重叠，不能将各板块成交额相加；次日仍需观察是否出现同步止跌。"
       },
       {
         "rank": 3,
         "name": "存储",
-        "confidence": 81,
-        "thesis": "核心样本整体冲高回落，局部红盘未能改变弱结构。",
+        "confidence": 77,
+        "thesis": "存储高成交样本整体走弱，个别核心承接尚不足以改变板块状态。",
         "evidence": [
-          "3只信号样本均为TREND_DOWN，状态为FADING",
-          "兆易创新跌3.75%并收近低位，长鑫科技虽上涨0.51%但冲高回落"
+          "3只高成交样本全部下跌，状态为FADING",
+          "德明利和兆易创新呈TREND_DOWN，长鑫科技相对抗跌"
         ],
-        "risk": "需观察核心是否同步止跌，单只抗跌不能确认板块修复。"
-      },
-      {
-        "rank": 4,
-        "name": "化学制品及农化制品",
-        "confidence": 85,
-        "thesis": "跌停集中，兑现压力明显。",
-        "evidence": [
-          "供应商行业分类中化学制品13家、农化制品5家跌停",
-          "多氟多跌停，收于当日低位"
-        ],
-        "risk": "跌停分布反映情绪压力，不能据此推断所有化工细分的完整板块表现。"
+        "risk": "局部相对强势可能与板块整体弱势并存，不宜将单股修复直接外推。"
       }
     ]
   },
   "B": [
-    {
-      "code": "000158",
-      "name": "常山北明",
-      "role": "LEADER",
-      "windvane_score": null,
-      "source": null
-    },
     {
       "code": "600410",
       "name": "华胜天成",
@@ -242,23 +287,30 @@
       "source": null
     },
     {
-      "code": "600839",
-      "name": "四川长虹",
+      "code": "002261",
+      "name": "拓维信息",
       "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "002131",
-      "name": "利欧股份",
+      "code": "002268",
+      "name": "电科网安",
       "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "603083",
-      "name": "剑桥科技",
-      "role": "WEAK_ANCHOR",
+      "code": "600809",
+      "name": "山西汾酒",
+      "role": "LEADER",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "688795",
+      "name": "摩尔线程",
+      "role": "LEADER",
       "windvane_score": null,
       "source": null
     },
@@ -277,9 +329,9 @@
       "source": null
     },
     {
-      "code": "600519",
-      "name": "贵州茅台",
-      "role": "LEADER",
+      "code": "688027",
+      "name": "国盾量子",
+      "role": "WEAK_ANCHOR",
       "windvane_score": null,
       "source": null
     }
@@ -291,20 +343,25 @@
     "source": "PRIVATE_SERVER_ONLY"
   },
   "next_day_checks": [
-    "先确认跌停数量和跌停开板情况是否改善，指数前30分钟及午后是否止跌；若继续恶化，仓位上限不等于必须使用。",
-    "检查软件高成交核心能否同步保持相对强势，并在5分钟回踩中形成承接；否则继续仅作观察。",
-    "检查中际旭创、剑桥科技、东山精密等弱风向标是否同步止跌，避免将单只反弹视为板块反转。",
-    "检查华胜天成、荣联科技等高换手核心的开板兑现与承接，避免追逐高开加速。",
-    "概念成员为历史快照且生效日期未核实，概念指数为延时供应商数据；不得用概念交叉样本代替全板块广度。",
-    "账户未知，不生成持仓操作；海外风向标等待可靠增量数据。",
+    "前30分钟观察指数是否止跌，以及跌停、炸板和高位股兑现是否收敛。",
+    "核验华胜天成、拓维信息等软件高成交核心是否同步承接，而非仅少数股冲高。",
+    "观察中际旭创、东山精密等弱势锚是否继续下行，防范硬件抛压外溢。",
+    "观察酒类高成交股同步性，山西汾酒单股走强不足以确认主线。",
     "总仓位上限为0%，保持防御，不新增风险敞口。"
   ],
   "decision_state": {
     "consensus": [
       {
         "type": "stock",
-        "code": "000158",
-        "name": "常山北明",
+        "code": "002065",
+        "name": "东华软件",
+        "tier": "TIER_A",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
+      },
+      {
+        "type": "stock",
+        "code": "002197",
+        "name": "证通电子",
         "tier": "TIER_A",
         "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
       }
@@ -312,39 +369,27 @@
     "disagreement": [
       {
         "type": "stock",
-        "code": "600839",
-        "name": "四川长虹",
+        "code": "002642",
+        "name": "荣联科技",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "002131",
-        "name": "利欧股份",
+        "code": "600809",
+        "name": "山西汾酒",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "002261",
-        "name": "拓维信息",
+        "code": "002268",
+        "name": "电科网安",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "600519",
-        "name": "贵州茅台",
+        "code": "002086",
+        "name": "东方海洋",
         "summary": "多系统存在明显分歧，Reviewer=None"
-      },
-      {
-        "type": "stock",
-        "code": "600895",
-        "name": "张江高科",
-        "summary": "多系统存在明显分歧，Reviewer=None"
-      },
-      {
-        "type": "market_regime",
-        "rule": "RISK_OFF",
-        "researcher": "PANIC",
-        "reviewer": "UNCERTAIN"
       }
     ],
     "uncertainty": []

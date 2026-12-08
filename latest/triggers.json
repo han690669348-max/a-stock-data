@@ -1,33 +1,14 @@
 {
-  "trade_date": "20261207",
-  "market_regime": "RISK_OFF",
-  "max_total_position": 0.3,
+  "trade_date": "20261208",
+  "market_regime": "RISK_ON_ROTATION",
+  "max_total_position": 0.7,
   "A1": [
     {
-      "股票代码": "002197",
-      "名称": "证通电子",
-      "reference_close": 10.89,
-      "reference_high": 10.89,
-      "reference_low": 9.22,
-      "score": 14,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "600809",
-      "名称": "山西汾酒",
-      "reference_close": 159.83,
-      "reference_high": 160.0,
-      "reference_low": 145.78,
+      "股票代码": "000158",
+      "名称": "常山北明",
+      "reference_close": 25.0,
+      "reference_high": 25.0,
+      "reference_low": 22.91,
       "score": 13,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -42,11 +23,30 @@
       ]
     },
     {
-      "股票代码": "002642",
-      "名称": "荣联科技",
-      "reference_close": 13.45,
-      "reference_high": 13.59,
-      "reference_low": 12.39,
+      "股票代码": "603083",
+      "名称": "剑桥科技",
+      "reference_close": 101.43,
+      "reference_high": 102.49,
+      "reference_low": 96.16,
+      "score": 13,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "002268",
+      "名称": "电科网安",
+      "reference_close": 20.46,
+      "reference_high": 20.46,
+      "reference_low": 17.85,
       "score": 12,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -61,12 +61,12 @@
       ]
     },
     {
-      "股票代码": "002086",
-      "名称": "东方海洋",
-      "reference_close": 5.31,
-      "reference_high": 5.4,
-      "reference_low": 4.88,
-      "score": 11,
+      "股票代码": "600839",
+      "名称": "四川长虹",
+      "reference_close": 9.38,
+      "reference_high": 9.49,
+      "reference_low": 8.35,
+      "score": 12,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -80,12 +80,12 @@
       ]
     },
     {
-      "股票代码": "002065",
-      "名称": "东华软件",
-      "reference_close": 7.99,
-      "reference_high": 8.09,
-      "reference_low": 7.36,
-      "score": 10,
+      "股票代码": "002261",
+      "名称": "拓维信息",
+      "reference_close": 35.56,
+      "reference_high": 36.03,
+      "reference_low": 30.5,
+      "score": 11,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -101,12 +101,31 @@
   ],
   "A2": [
     {
-      "股票代码": "000158",
-      "名称": "常山北明",
-      "reference_close": 23.72,
-      "reference_high": 24.15,
-      "reference_low": 22.87,
-      "score": 6,
+      "股票代码": "000062",
+      "名称": "深圳华强",
+      "reference_close": 28.5,
+      "reference_high": 28.88,
+      "reference_low": 26.41,
+      "score": 8,
+      "trigger": [
+        "必须先出现从弱转强，而不是因为板块概念直接买入",
+        "前30分钟相对指数由负转正",
+        "重新站回前一日收盘附近并出现承接",
+        "对应主线核心风向标同步转强"
+      ],
+      "invalidation": [
+        "继续DAY_UNDERPERFORM",
+        "冲高再次形成SPIKE_FADE",
+        "板块核心风向标继续走弱"
+      ]
+    },
+    {
+      "股票代码": "002579",
+      "名称": "中京电子",
+      "reference_close": 16.07,
+      "reference_high": 16.76,
+      "reference_low": 15.18,
+      "score": 5,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
         "前30分钟相对指数由负转正",

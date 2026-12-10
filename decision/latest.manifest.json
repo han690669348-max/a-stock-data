@@ -1,8 +1,8 @@
 {
   "status": "SUCCESS",
-  "trade_date": "20261209",
+  "trade_date": "20261210",
   "schema_version": "public-morning-baseline-1.0",
-  "sha256_canonical": "9fcc17a064d5d78740ae4c591abd7742f430bb07533d279cfebc2e722f2ce998",
-  "published_at": "2026-12-09T18:09:07.654845+08:00",
+  "sha256_canonical": "a9ee84f59b648c5928b7b2d29a0d2de77945c5586dddd88097b686640127afc5",
+  "published_at": "2026-12-10T18:08:39.441932+08:00",
   "source": "PUBLIC_MORNING_SANITIZER_V1"
 }

@@ -2,8 +2,8 @@
   "status": "SUCCESS",
   "schema_version": "public-morning-baseline-1.0",
   "morning_contract_version": "1.0",
-  "trade_date": "20261210",
-  "published_at": "2026-12-10T18:08:39.441932+08:00",
+  "trade_date": "20261211",
+  "published_at": "2026-12-11T18:08:22.386221+08:00",
   "market": {
     "regime": "RISK_ON_ROTATION",
     "position_cap_pct": 40,
@@ -11,89 +11,27 @@
   },
   "A1": [
     {
-      "code": "000555",
-      "name": "神州信息",
+      "code": "002242",
+      "name": "九阳股份",
       "tier": "TIER_A",
-      "score": 78,
-      "confidence": 70,
-      "theme": "软件和信息技术服务",
-      "trigger": "前30分钟保持相对强势，第一次回踩获得承接并重新走强，同时软件强势股保持同步。",
-      "invalidation": "回踩后持续走低，无法重新站回昨日收盘，或板块核心同步转弱。",
-      "forbidden": "禁止开盘急拉后追高；禁止忽略昨日大振幅风险。",
+      "score": 80,
+      "confidence": 71,
+      "theme": "家电",
+      "trigger": "前30分钟保持相对强势，第一次回踩有承接并重新转强，同时观察家电同向个股是否配合。",
+      "invalidation": "冲高后持续跌回昨日收盘下方，或首次回踩失守后反抽无力。",
+      "forbidden": "禁止高开后脱离承接追涨，禁止忽视家电内部负反馈。",
       "reference_prices": {
         "previous_close": {
-          "value": 15.21,
-          "source": "TUSHARE_DAILY_CLOSE@20261210"
+          "value": 37.67,
+          "source": "TUSHARE_DAILY_CLOSE@20261211"
         },
         "day_high": {
-          "value": 15.6,
-          "source": "intraday_structure.csv@20261210"
+          "value": 37.89,
+          "source": "intraday_structure.csv@20261211"
         },
         "day_low": {
-          "value": 13.5,
-          "source": "intraday_structure.csv@20261210"
-        }
-      },
-      "provenance": {
-        "membership": "FINAL_ARBITER_V1_1",
-        "tier": "FINAL_ARBITER_V1_1",
-        "execution_conditions": "TERRA_V2_INHERITED",
-        "reference_prices": "PYTHON_VERIFIED"
-      }
-    },
-    {
-      "code": "002354",
-      "name": "天娱数科",
-      "tier": "TIER_A",
-      "score": 69,
-      "confidence": 58,
-      "theme": "互联网服务",
-      "trigger": "换手后第一次回踩保持承接并重新走强，同时相关软件强势股不明显转弱。",
-      "invalidation": "开板后连续走低，反抽无力且相关强势股同步回落。",
-      "forbidden": "禁止无换手追板；禁止将单股强度推断为已确认的行业主线。",
-      "reference_prices": {
-        "previous_close": {
-          "value": 7.14,
-          "source": "TUSHARE_DAILY_CLOSE@20261210"
-        },
-        "day_high": {
-          "value": 7.14,
-          "source": "intraday_structure.csv@20261210"
-        },
-        "day_low": {
-          "value": 6.62,
-          "source": "intraday_structure.csv@20261210"
-        }
-      },
-      "provenance": {
-        "membership": "FINAL_ARBITER_V1_1",
-        "tier": "FINAL_ARBITER_V1_1",
-        "execution_conditions": "TERRA_V2_INHERITED",
-        "reference_prices": "PYTHON_VERIFIED"
-      }
-    },
-    {
-      "code": "002086",
-      "name": "东方海洋",
-      "tier": "TIER_A",
-      "score": 68,
-      "confidence": 57,
-      "theme": "水产个股",
-      "trigger": "前30分钟保持相对强势，第一次回踩企稳并重新走强，量价承接持续。",
-      "invalidation": "冲高后跌回昨日收盘下方且反抽无力，或盘中持续放量走弱。",
-      "forbidden": "禁止急拉追高；禁止忽略连续三日累计涨幅偏离及高换手风险。",
-      "reference_prices": {
-        "previous_close": {
-          "value": 6.64,
-          "source": "TUSHARE_DAILY_CLOSE@20261210"
-        },
-        "day_high": {
-          "value": 6.78,
-          "source": "intraday_structure.csv@20261210"
-        },
-        "day_low": {
-          "value": 6.0,
-          "source": "intraday_structure.csv@20261210"
+          "value": 35.31,
+          "source": "intraday_structure.csv@20261211"
         }
       },
       "provenance": {
@@ -107,173 +45,212 @@
   "A2": [],
   "observe": [
     {
-      "code": "002579",
-      "name": "中京电子",
+      "code": "002384",
+      "name": "东山精密",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "002642",
-      "name": "荣联科技",
+      "code": "600183",
+      "name": "生益科技",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
     },
     {
-      "code": "001309",
-      "name": "德明利",
+      "code": "002268",
+      "name": "电科网安",
       "tier": "OBSERVE",
       "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "002708",
+      "name": "光洋股份",
+      "tier": "OBSERVE",
+      "reviewer_verdict": null
     }
   ],
   "themes": {
     "emotion": [
       {
         "rank": 1,
-        "name": "旅游及消费",
-        "confidence": 86,
-        "thesis": "旅游景区涨停扩散最集中，餐饮和酒类也有连板表现。",
+        "name": "旅游餐饮及零售",
+        "confidence": 82,
+        "thesis": "消费方向连板与涨停扩散较明显，是今日较强的短线情绪集群。",
         "evidence": [
-          "旅游及景行业6只涨停，峨眉山Ａ2连板",
-          "西安饮食和会稽山均为4连板",
-          "旅游酒店供应商延时板块指数上涨5.61%"
+          "旅游及景3只、一般零售3只涨停",
+          "西安饮食5连板，峨眉山Ａ3连板，桂林旅游2连板",
+          "桂林旅游换手约27.46%，盘中开板5次后回封"
         ],
-        "risk": "陕西旅游炸板；旅游方向缺少足够的高成交核心五分钟同步证据，不能仅凭涨停数量确认交易主线。"
+        "risk": "高换手与多次开板提示兑现压力；该集群缺少足够的高成交核心5分钟同步证据。"
       },
       {
         "rank": 2,
-        "name": "通信服务与IT服务",
-        "confidence": 75,
-        "thesis": "通信服务和IT服务出现多只涨停，兼有连板及高换手情绪标的。",
+        "name": "电力",
+        "confidence": 78,
+        "thesis": "电力行业涨停数量靠前，情绪有扩散。",
         "evidence": [
-          "通信服务3只涨停，二六三3连板",
-          "IT服务Ⅱ有2只涨停，荣联科技成交44.23亿元、换手48.18%"
+          "电力行业4只涨停",
+          "华电辽能首板，立新能源炸板"
         ],
-        "risk": "荣联科技盘中开板24次，软件高成交核心分化，情绪扩散不等于板块同步。"
+        "risk": "高成交电力样本只有2只且缺少5分钟信号，不能据此确认交易主线。"
+      },
+      {
+        "rank": 3,
+        "name": "包装印刷",
+        "confidence": 73,
+        "thesis": "包装印刷涨停数量靠前，局部连板延续。",
+        "evidence": [
+          "包装印刷4只涨停",
+          "陕西金叶2连板"
+        ],
+        "risk": "未提供该方向足够的高成交核心及完整板块承接证据。"
+      },
+      {
+        "rank": 4,
+        "name": "家电",
+        "confidence": 65,
+        "thesis": "家电个股有较高换手涨停及大成交强势表现。",
+        "evidence": [
+          "长虹美菱首板，换手约30.07%",
+          "九阳股份上涨6.71%，尾段走强"
+        ],
+        "risk": "四川长虹跌停，家电内部差异较大，不能将个股强势视为全板块同步。"
       }
     ],
     "trading": [],
     "watch": [
       {
         "rank": 1,
-        "name": "存储",
-        "confidence": 64,
-        "thesis": "高成交样本同涨且有相对强度，但回落后的五分钟承接和次日可交易性仍待确认。",
+        "name": "家电",
+        "confidence": 62,
+        "thesis": "消费方向有高成交强势个股和涨停配合，等待验证持续性。",
         "evidence": [
-          "Top100样本3只全部上涨，板块状态为CONFIRMING",
-          "长鑫科技日内相对强度为正，德明利日内相对强度为正"
+          "九阳股份成交约37.1亿元，5分钟结构为回落修复、趋势向上且尾段走强",
+          "石头科技上涨4.72%，但尾段相对走弱",
+          "长虹美菱、华翔股份涨停"
         ],
-        "risk": "德明利冲高回落且尾盘相对走弱，兆易创新收于当日区间偏低位置；样本仅3只。"
+        "risk": "四川长虹跌停；家电方向同步性和次日接力仍需验证。"
       },
       {
         "rank": 2,
-        "name": "软件和信息技术服务",
-        "confidence": 61,
-        "thesis": "神州信息和慧博云通午后强势，荣联科技高换手涨停，但行业内部尚未同步。",
+        "name": "PCB及覆铜板",
+        "confidence": 58,
+        "thesis": "高成交核心盘中普遍修复、相对强度为正，但尚未形成一致上涨。",
         "evidence": [
-          "神州信息和慧博云通均有尾盘相对强势及TREND_UP标签",
-          "行业Top100样本11只中仅45.45%上涨，状态为DIVERGING",
-          "华胜天成与拓维信息分别下跌2.39%和5.30%"
+          "PCB三个高成交样本均下跌，盘中相对强度均为正",
+          "东山精密和生益科技均呈回落修复、趋势向上结构",
+          "沪电股份尾段走弱"
         ],
-        "risk": "高成交弱核心与强势股分化明显，荣联科技反复开板，需等待板块共同修复。"
+        "risk": "板块绝对涨幅不一致且高成交科技整体承压，修复可能演变为反弹兑现。"
       },
       {
         "rank": 3,
-        "name": "水产个股强度",
-        "confidence": 49,
-        "thesis": "东方海洋午后承接较强，可观察个股延续，但不据此确认板块主线。",
+        "name": "CPO及光模块",
+        "confidence": 54,
+        "thesis": "中际旭创高成交修复较强，但同行尚未同步确认。",
         "evidence": [
-          "东方海洋成交39.92亿元，尾盘相对强度为正",
-          "渔业高成交结构样本仅1只"
+          "中际旭创成交约197.9亿元，探底回升并收于日内相对高位",
+          "新易盛、天孚通信回落修复后尾段走弱",
+          "CPO高成交样本4只中仅1只上涨"
         ],
-        "risk": "连续三日累计涨幅偏离和高换手已触发龙虎榜，波动与兑现风险较高。"
+        "risk": "太辰光尾段显著走弱，板块分化及午后兑现仍明显。"
+      },
+      {
+        "rank": 4,
+        "name": "电力",
+        "confidence": 49,
+        "thesis": "涨停扩散与高成交样本上涨并存，但盘中承接证据不足。",
+        "evidence": [
+          "电力行业4只涨停",
+          "长江电力和华电新能均上涨"
+        ],
+        "risk": "两只高成交样本均无已提供的5分钟结构信号，不能确认同步承接。"
       }
     ],
     "weak": [
       {
         "rank": 1,
-        "name": "AI芯片高成交核心",
-        "confidence": 80,
-        "thesis": "已采样核心同步走弱，尾盘结构及相对强度偏弱。",
+        "name": "软件和信息技术服务",
+        "confidence": 88,
+        "thesis": "高成交核心普遍承压，个别强势股不足以扭转板块弱势。",
         "evidence": [
-          "寒武纪和海光信息分别下跌1.41%和2.48%，均接近当日低位收盘",
-          "海光信息带TREND_DOWN和LATE_WEAKNESS标签",
-          "历史概念映射的Top100样本6只中2只上涨，映射时效未核实"
+          "高成交样本11只中约18%上涨，平均跌幅约6.07%",
+          "华胜天成、常山北明冲高回落并收于低位附近，拓维信息跌停",
+          "电科网安盘中修复，但属局部强势"
         ],
-        "risk": "弱势判断仅针对已采样核心，不代表全部AI芯片个股同步下跌。"
+        "risk": "跌停及低位收盘核心可能延续负反馈；不得将个股修复直接视为板块反转。"
       },
       {
         "rank": 2,
-        "name": "半导体设备",
-        "confidence": 75,
-        "thesis": "高成交设备股冲高兑现明显，板块午后相对走弱。",
+        "name": "半导体设备及专用设备",
+        "confidence": 86,
+        "thesis": "高成交核心同步走弱，专用设备状态为FADING。",
         "evidence": [
-          "北方华创炸板，收盘较日高回落5.24%",
-          "中微公司和长川科技分别较日高回落9.64%和9.26%，均有尾盘走弱标签",
-          "专用设备制造业信号样本中有3只弱风向标，平均尾盘相对强度为负"
+          "专用设备高成交样本12只中约17%上涨，5个信号样本中4个为弱锚",
+          "北方华创尾段走弱，长川科技接近日内低位收盘"
         ],
-        "risk": "设备股当日仍有上涨和日内相对强势个股，不能将冲高回落直接视为板块全面下跌。"
+        "risk": "局部强势股与板块整体背离，反弹持续性有待确认。"
       },
       {
         "rank": 3,
-        "name": "光模块及PCB高成交核心",
-        "confidence": 72,
-        "thesis": "高成交样本虽多数收涨，但核心普遍冲高回落，承接质量不足。",
+        "name": "存储",
+        "confidence": 84,
+        "thesis": "高成交样本全数下跌，尾段承接偏弱。",
         "evidence": [
-          "中际旭创和新易盛均有SPIKE_FADE标签",
-          "东山精密、沪电股份及生益科技收于当日区间偏低位置",
-          "PCB样本3只中仅1只日内相对强度为正"
+          "存储3个高成交样本全部下跌，状态为FADING",
+          "长鑫科技放量走弱并接近日内低位收盘，德明利尾段跑输"
         ],
-        "risk": "胜宏科技和中京电子表现较强；此处针对核心兑现压力，不否认个别强股。"
+        "risk": "兆易创新盘中修复仅代表局部改善，不能单独确认板块止跌。"
       }
     ]
   },
   "B": [
     {
-      "code": "000555",
-      "name": "神州信息",
-      "role": "软件强势风向标",
+      "code": "300308",
+      "name": "中际旭创",
+      "role": "CPO高成交强势风向标",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "002642",
-      "name": "荣联科技",
-      "role": "IT服务情绪风向标",
+      "code": "300750",
+      "name": "宁德时代",
+      "role": "高成交指数权重强势风向标",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "002579",
-      "name": "中京电子",
-      "role": "电子方向情绪风向标",
+      "code": "002242",
+      "name": "九阳股份",
+      "role": "消费方向强势风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "role": "软件高成交弱势风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "role": "软件跌停负反馈风向标",
       "windvane_score": null,
       "source": null
     },
     {
       "code": "688825",
       "name": "长鑫科技",
-      "role": "存储确认风向标",
+      "role": "存储高成交弱势风向标",
       "windvane_score": null,
       "source": null
     },
     {
-      "code": "300308",
-      "name": "中际旭创",
-      "role": "光模块弱风向标",
-      "windvane_score": null,
-      "source": null
-    },
-    {
-      "code": "688981",
-      "name": "中芯国际",
-      "role": "芯片弱风向标",
-      "windvane_score": null,
-      "source": null
-    },
-    {
-      "code": "688041",
-      "name": "海光信息",
-      "role": "AI芯片弱风向标",
+      "code": "002708",
+      "name": "光洋股份",
+      "role": "高波动换手风向标",
       "windvane_score": null,
       "source": null
     }
@@ -285,33 +262,19 @@
     "source": "PRIVATE_SERVER_ONLY"
   },
   "next_day_checks": [
-    "观察指数前30分钟及午后五分钟结构能否企稳，尤其关注科创50是否继续弱于其他指数。",
-    "核对旅游消费连板溢价与炸板反馈，区分情绪延续和高位兑现。",
-    "观察软件强势股与华胜天成、拓维信息等高成交弱核心能否同步改善。",
-    "观察存储核心回踩承接，以及光模块、PCB和半导体设备高成交股是否继续冲高回落。",
-    "若高位股集中兑现、核心承接恶化或触发条件不成立，不因观察池存在而强行交易。",
-    "海外风向标等待次日可靠增量，账户未接入前不生成A2。"
+    "观察指数前30分钟结构及午后是否再次转弱，确认探底回升能否延续。",
+    "观察拓维信息、四川长虹和东方海洋的跌停负反馈是否缓和。",
+    "观察九阳股份及家电同向个股能否同步承接，避免仅凭单股强势确认主线。",
+    "观察PCB核心和中际旭创等高成交股的第一次回踩及板块同步性。",
+    "若高成交核心持续走弱或兑现扩散，降低实际风险暴露。",
+    "概念成员快照时效未验证，相关板块指数为延时辅助数据，次日须重新核验。"
   ],
   "decision_state": {
     "consensus": [
       {
         "type": "stock",
-        "code": "000555",
-        "name": "神州信息",
-        "tier": "TIER_A",
-        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
-      },
-      {
-        "type": "stock",
-        "code": "002354",
-        "name": "天娱数科",
-        "tier": "TIER_A",
-        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
-      },
-      {
-        "type": "stock",
-        "code": "002086",
-        "name": "东方海洋",
+        "code": "002242",
+        "name": "九阳股份",
         "tier": "TIER_A",
         "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
       }
@@ -319,21 +282,27 @@
     "disagreement": [
       {
         "type": "stock",
-        "code": "002579",
-        "name": "中京电子",
+        "code": "002384",
+        "name": "东山精密",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "002642",
-        "name": "荣联科技",
+        "code": "600183",
+        "name": "生益科技",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
       },
       {
         "type": "stock",
-        "code": "001309",
-        "name": "德明利",
+        "code": "002268",
+        "name": "电科网安",
         "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "002708",
+        "name": "光洋股份",
+        "summary": "多系统存在明显分歧，Reviewer=None"
       }
     ],
     "uncertainty": []

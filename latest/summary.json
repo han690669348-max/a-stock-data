@@ -1,86 +1,102 @@
 {
   "status": "ok",
   "source": "a-stock-agent",
-  "trade_date": "20261210",
-  "generated_at": "2026-12-10 18:02:44",
+  "trade_date": "20261211",
+  "generated_at": "2026-12-11 18:02:12",
   "timezone": "Asia/Shanghai",
   "market_data_complete": true,
   "baseline_stale": false,
   "source_trade_dates": {
-    "spot": "20261210",
-    "daily": "20261210",
-    "lhb": "20261210",
-    "zt": "20261210",
-    "zb": "20261210",
-    "dt": "20261210"
+    "spot": "20261211",
+    "daily": "20261211",
+    "lhb": "20261211",
+    "zt": "20261211",
+    "zb": "20261211",
+    "dt": "20261211"
   },
   "market_input_sha256": {
-    "top100.csv": "8dd8e81082eddc8ed177bfd4507ea522b57d2708549c6f5dc8edfefe31480ccf",
-    "lhb.csv": "e83a0d5ff2e80341624ed4a0387881456e8ccb24e5ba9ad2438ffe166b775202",
-    "core_pool.csv": "e7c0ad7db8aa9587dca809d342a03cb0c95d46cf7578e6c81b7e9497e8ad4e95",
-    "zt.csv": "aad9b3ec6c3f0f0957d2cd93d13916afff766c0dddf39912f7880b9a6626a06a",
-    "zb.csv": "4dd0138e60c2a9004f8c51365a4465b40a7dc8743e59bc592870aac76345b43e",
-    "dt.csv": "329c6f3f85a0f6ebff787512b799d05ca91cc9af3d9ba79c938f96e5d5904269"
+    "top100.csv": "19e9d52f7f75d952196e8f8ddcf431d6f2c0fa4b80745f1143548dc16397b017",
+    "lhb.csv": "27a6408ffdaf8cd632fd0177b219c1c819eebfbf8bc299e7672ceb35bd3088a5",
+    "core_pool.csv": "e66b7ed615b1331a2fd136d94d9a9f40d53fc0ea1b7d80ddfa7b4c69e2d1937a",
+    "zt.csv": "2a14e4c281806c1c8080dd3959c1af462429e0c4d55a65babbd9a5013e69bb1d",
+    "zb.csv": "f213af58f3fb3cc54bb60f7b3260c14637054d20123e8175021076b933ae708c",
+    "dt.csv": "527c3ee936e06881f02d90d0fb59703b39499635845aa771a5755be3c3dc573b"
   },
   "market": {
     "top100_count": 100,
-    "limit_up_count": 59,
-    "broken_limit_count": 30,
-    "limit_down_count": 1
+    "limit_up_count": 57,
+    "broken_limit_count": 15,
+    "limit_down_count": 6
   },
   "lhb": {
-    "raw_records": 70,
-    "unique_stocks": 58,
-    "top100_intersection_count": 6
+    "raw_records": 72,
+    "unique_stocks": 60,
+    "top100_intersection_count": 8
   },
   "core_pool": [
     {
       "股票代码": "600410",
       "名称": "华胜天成",
-      "最新价": 27.83,
-      "涨跌幅": -2.39,
-      "成交额": 10287533856.0,
+      "最新价": 25.34,
+      "涨跌幅": -8.947,
+      "成交额": 13224777497.0,
+      "龙虎榜原因": "换手率达20%的证券"
+    },
+    {
+      "股票代码": "002261",
+      "名称": "拓维信息",
+      "最新价": 28.81,
+      "涨跌幅": -9.997,
+      "成交额": 7271685821.0,
+      "龙虎榜原因": "跌幅偏离值达7%的证券"
+    },
+    {
+      "股票代码": "600839",
+      "名称": "四川长虹",
+      "最新价": 7.88,
+      "涨跌幅": -9.943,
+      "成交额": 5254654981.0,
+      "龙虎榜原因": "跌幅偏离值达7%的证券"
+    },
+    {
+      "股票代码": "002685",
+      "名称": "华东重机",
+      "最新价": 9.75,
+      "涨跌幅": 4.278,
+      "成交额": 4932443828.0,
       "龙虎榜原因": "换手率达20%的证券"
     },
     {
       "股票代码": "002642",
       "名称": "荣联科技",
-      "最新价": 14.01,
-      "涨跌幅": 9.97,
-      "成交额": 4422778227.0,
-      "龙虎榜原因": "涨幅偏离值达7%的证券 | 换手率达20%的证券"
+      "最新价": 14.22,
+      "涨跌幅": 1.499,
+      "成交额": 4510530310.0,
+      "龙虎榜原因": "换手率达20%的证券"
     },
     {
       "股票代码": "002086",
       "名称": "东方海洋",
-      "最新价": 6.64,
-      "涨跌幅": 7.27,
-      "成交额": 3992072827.0,
-      "龙虎榜原因": "连续三个交易日内，涨幅偏离值累计达20%的证券 | 换手率达20%的证券"
+      "最新价": 5.98,
+      "涨跌幅": -9.94,
+      "成交额": 4467531042.0,
+      "龙虎榜原因": "跌幅偏离值达7%的证券 | 换手率达20%的证券"
     },
     {
-      "股票代码": "002579",
-      "名称": "中京电子",
-      "最新价": 16.82,
-      "涨跌幅": 10.01,
-      "成交额": 3241472410.0,
-      "龙虎榜原因": "涨幅偏离值达7%的证券 | 换手率达20%的证券"
+      "股票代码": "300324",
+      "名称": "旋极信息",
+      "最新价": 5.22,
+      "涨跌幅": -17.011,
+      "成交额": 2757828218.0,
+      "龙虎榜原因": ""
     },
     {
-      "股票代码": "000555",
-      "名称": "神州信息",
-      "最新价": 15.21,
-      "涨跌幅": 3.05,
-      "成交额": 2874980490.0,
+      "股票代码": "002708",
+      "名称": "光洋股份",
+      "最新价": 30.44,
+      "涨跌幅": 4.247,
+      "成交额": 2661945343.0,
       "龙虎榜原因": "振幅值达15%的证券"
-    },
-    {
-      "股票代码": "002354",
-      "名称": "天娱数科",
-      "最新价": 7.14,
-      "涨跌幅": 10.02,
-      "成交额": 2687980491.0,
-      "龙虎榜原因": "涨幅偏离值达7%的证券"
     }
   ],
   "files": {
@@ -106,16 +122,16 @@
     "triggers": "/latest/triggers.json"
   },
   "candidate_pool": {
-    "count": 38,
+    "count": 40,
     "max_pool": 40,
-    "generated_at": "2026-12-10 18:02:46"
+    "generated_at": "2026-12-11 18:02:14"
   },
   "intraday": {
     "period": "5m",
-    "requested_stocks": 38,
-    "success_stocks": 38,
+    "requested_stocks": 40,
+    "success_stocks": 40,
     "failed_stocks": 0,
-    "generated_at": "2026-12-10 18:04:43"
+    "generated_at": "2026-12-11 18:04:42"
   },
   "relative_strength": {
     "benchmarks": [
@@ -124,23 +140,23 @@
       "创业板指",
       "科创50"
     ],
-    "stocks": 38,
-    "generated_at": "2026-12-10 18:05:09"
+    "stocks": 40,
+    "generated_at": "2026-12-11 18:04:53"
   },
   "windvane": {
-    "count": 28,
-    "leaders": 6,
-    "confirms": 5,
-    "weak_anchors": 15,
-    "generated_at": "2026-12-10 18:05:12"
+    "count": 37,
+    "leaders": 10,
+    "confirms": 8,
+    "weak_anchors": 18,
+    "generated_at": "2026-12-11 18:04:54"
   },
   "sector_strength": {
     "version": "1.2",
     "breadth_universe": 100,
-    "signal_universe": 35,
+    "signal_universe": 37,
     "industry_count": 23,
     "theme_count": 11,
-    "generated_at": "2026-12-10 18:05:13"
+    "generated_at": "2026-12-11 18:04:56"
   },
   "decision": {
     "market_regime": "NEUTRAL",
@@ -148,7 +164,7 @@
     "max_total_position": 0.5,
     "decision_universe": 18,
     "a1_count": 5,
-    "a2_count": 5,
-    "generated_at": "2026-12-10 18:05:15"
+    "a2_count": 4,
+    "generated_at": "2026-12-11 18:04:57"
   }
 }

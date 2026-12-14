@@ -1,0 +1,443 @@
+{
+  "status": "SUCCESS",
+  "schema_version": "public-morning-baseline-1.0",
+  "morning_contract_version": "1.0",
+  "trade_date": "20261214",
+  "published_at": "2026-12-14T18:08:04.624807+08:00",
+  "market": {
+    "regime": "RISK_ON_ROTATION",
+    "position_cap_pct": 40,
+    "source": "FINAL_ARBITER_V1_1"
+  },
+  "A1": [
+    {
+      "code": "601991",
+      "name": "大唐发电",
+      "tier": "TIER_A",
+      "score": 80,
+      "confidence": 72,
+      "theme": "电力",
+      "trigger": "前30分钟保持相对强势，第一次回踩有5分钟承接，同时电力情绪股未明显转弱。",
+      "invalidation": "回踩后持续失守昨日收盘且反抽无力，或电力核心同步走弱。",
+      "forbidden": "禁止高开后无承接追涨，禁止把涨停数量当作持续性保证。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 4.85,
+          "source": "TUSHARE_DAILY_CLOSE@20261214"
+        },
+        "day_high": {
+          "value": 4.9,
+          "source": "intraday_structure.csv@20261214"
+        },
+        "day_low": {
+          "value": 4.47,
+          "source": "intraday_structure.csv@20261214"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "tier": "TIER_A",
+      "score": 75,
+      "confidence": 66,
+      "theme": "通信设备局部强势",
+      "trigger": "前30分钟维持相对强势，回踩昨日收盘附近或盘中第一次回踩时出现5分钟承接。",
+      "invalidation": "回踩后持续失守昨日收盘，且反弹无法恢复相对强势。",
+      "forbidden": "禁止在通信设备内部明显分化时无条件追高。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 81.94,
+          "source": "TUSHARE_DAILY_CLOSE@20261214"
+        },
+        "day_high": {
+          "value": 81.99,
+          "source": "intraday_structure.csv@20261214"
+        },
+        "day_low": {
+          "value": 76.93,
+          "source": "intraday_structure.csv@20261214"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "002594",
+      "name": "比亚迪",
+      "tier": "TIER_B",
+      "score": 78,
+      "confidence": 70,
+      "theme": "汽车整车",
+      "trigger": "前30分钟保持相对强势，第一次回踩企稳后重新走强，同时汽车方向有同步响应。",
+      "invalidation": "跌破昨日收盘后持续无法收复，或汽车核心同步冲高回落。",
+      "forbidden": "禁止单凭昨日涨幅追高，禁止在板块分歧扩大时追突破。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 77.15,
+          "source": "TUSHARE_DAILY_CLOSE@20261214"
+        },
+        "day_high": {
+          "value": 78.69,
+          "source": "intraday_structure.csv@20261214"
+        },
+        "day_low": {
+          "value": 73.54,
+          "source": "intraday_structure.csv@20261214"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "603667",
+      "name": "五洲新春",
+      "tier": "TIER_B",
+      "score": 70,
+      "confidence": 61,
+      "theme": "通用设备",
+      "trigger": "充分换手后仍能维持相对强势，第一次回踩有承接，且通用设备强势样本同步稳定。",
+      "invalidation": "开板或冲高后持续走弱，跌破昨日收盘且不能收复。",
+      "forbidden": "禁止无换手追板，禁止忽略宁波东力等弱势样本的反馈。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 61.04,
+          "source": "TUSHARE_DAILY_CLOSE@20261214"
+        },
+        "day_high": {
+          "value": 61.04,
+          "source": "intraday_structure.csv@20261214"
+        },
+        "day_low": {
+          "value": 58.26,
+          "source": "intraday_structure.csv@20261214"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    }
+  ],
+  "A2": [],
+  "observe": [
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "000555",
+      "name": "神州信息",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "603119",
+      "name": "浙江荣泰",
+      "tier": "OBSERVE",
+      "reviewer_verdict": null
+    }
+  ],
+  "themes": {
+    "emotion": [
+      {
+        "rank": 1,
+        "name": "电力与电网设备",
+        "confidence": 85,
+        "thesis": "电力是涨停扩散最集中的行业，电网设备也有连板情绪。",
+        "evidence": [
+          "电力8只涨停，电网设备3只涨停",
+          "华电辽能、杭州热电均为2连板，望变电气为3连板"
+        ],
+        "risk": "电力高成交核心的5分钟样本有限，情绪扩散不等于交易主线已确认。"
+      },
+      {
+        "rank": 2,
+        "name": "汽车产业链",
+        "confidence": 70,
+        "thesis": "汽车零部件和乘用车均出现涨停扩散，同时存在明显炸板分歧。",
+        "evidence": [
+          "汽车零部件4只涨停、6只出现在炸板清单；乘用车2只涨停",
+          "长城汽车首板，精锻科技涨停"
+        ],
+        "risk": "汽车零部件有跌停个股，且炸板数量较多。"
+      },
+      {
+        "rank": 3,
+        "name": "通用设备",
+        "confidence": 64,
+        "thesis": "通用设备有多只涨停及高成交活跃股，但内部表现并不同步。",
+        "evidence": [
+          "通用设备3只涨停",
+          "五洲新春首板，国茂股份盘中4次开板后涨停"
+        ],
+        "risk": "宁波东力大跌，通用设备样本分化。"
+      }
+    ],
+    "trading": [
+      {
+        "rank": 1,
+        "name": "CPO与光模块核心",
+        "confidence": 68,
+        "thesis": "在已采集的高成交核心样本中，CPO和光模块表现出相对强势与回踩修复，是次日优先验证的交易方向，但并非整个概念板块普遍走强。",
+        "evidence": [
+          "CPO核心样本4只均上涨、日内相对强度均为正，板块状态为STRONG",
+          "天孚通信、新易盛、中际旭创和太辰光均有回踩修复结构，尾段收益为正",
+          "天孚通信、太辰光为风向标LEADER，新易盛、中际旭创为CONFIRM"
+        ],
+        "risk": "核心样本仅4只且均非主板；较宽的历史概念映射样本分化，成员时效未验证。次日须防高开回落及核心同步转弱。"
+      }
+    ],
+    "watch": [
+      {
+        "rank": 1,
+        "name": "电力",
+        "confidence": 66,
+        "thesis": "情绪扩散与大唐发电的高成交承接相互印证，但高成交板块同步性数据不足。",
+        "evidence": [
+          "电力8只涨停",
+          "大唐发电成交约29.32亿元，日内相对强度为正，午后接近高位收盘"
+        ],
+        "risk": "电力行业只有1只有效结构信号，不能据此认定完整主线。"
+      },
+      {
+        "rank": 2,
+        "name": "汽车整车及零部件",
+        "confidence": 61,
+        "thesis": "比亚迪高成交强势，整车及零部件情绪有所扩散，仍需更多核心同步承接。",
+        "evidence": [
+          "比亚迪上涨5.166%，成交约59.29亿元，日内相对强度为正",
+          "汽车制造业Top100样本3只均上涨，但仅1只有结构信号"
+        ],
+        "risk": "汽车零部件炸板较多；浙江荣泰收盘接近涨停，但原始清单仅列为炸板，不能直接认定封板。"
+      },
+      {
+        "rank": 3,
+        "name": "通用设备",
+        "confidence": 55,
+        "thesis": "五洲新春和冰山冷热有局部强度，需观察高换手之后能否转为一致承接。",
+        "evidence": [
+          "五洲新春涨停，冰山冷热上涨6.594%",
+          "行业状态为DIVERGING，4只有效信号中有2只弱锚"
+        ],
+        "risk": "冰山冷热尾段跑输基准，宁波东力下跌5.213%，内部兑现明显。"
+      },
+      {
+        "rank": 4,
+        "name": "PCB及AI硬件",
+        "confidence": 48,
+        "thesis": "部分高成交样本尾段修复，可观察是否跟随CPO核心改善，但尚不足以确认为独立交易主线。",
+        "evidence": [
+          "PCB核心样本3只均上涨，但有1只弱锚，平均日内相对强度略为负",
+          "东山精密尾段收益为正，沪电股份虽有尾段修复但全天相对强度为负"
+        ],
+        "risk": "生益科技冲高回落且趋势向下，板块强度与承接不一致。"
+      }
+    ],
+    "weak": [
+      {
+        "rank": 1,
+        "name": "半导体设备与芯片核心",
+        "confidence": 79,
+        "thesis": "高成交设备及芯片核心同步偏弱，部分个股收于低位。",
+        "evidence": [
+          "专用设备制造业状态为FADING，2只有效信号均为趋势向下",
+          "拓荆科技、华海清科分别下跌5.177%和6.661%",
+          "寒武纪、摩尔线程均为弱锚，收盘位置偏低"
+        ],
+        "risk": "长鑫科技逆势偏强，不能将所有芯片个股一概视为同步走弱。"
+      },
+      {
+        "rank": 2,
+        "name": "软件和信息技术服务",
+        "confidence": 73,
+        "thesis": "高成交核心强弱分裂，部分强势股的反弹尚不足以覆盖弱锚压力。",
+        "evidence": [
+          "行业6只有效信号中有4只弱锚，3只趋势向下",
+          "华胜天成下跌7.34%，拓维信息下跌3.506%",
+          "常山北明和神州信息尾段相对强势"
+        ],
+        "risk": "局部强股可能继续修复，行业弱势不等于所有个股都没有观察价值。"
+      },
+      {
+        "rank": 3,
+        "name": "银行",
+        "confidence": 68,
+        "thesis": "高成交银行样本上涨广度偏弱，对指数支撑有限。",
+        "evidence": [
+          "货币金融服务业Top100样本7只中仅1只上涨",
+          "行业状态为BREADTH_WEAK，平均涨跌幅为-1.147%"
+        ],
+        "risk": "该行业缺少有效5分钟信号，不能推断个股盘中承接。"
+      }
+    ]
+  },
+  "B": [
+    {
+      "code": "300394",
+      "name": "天孚通信",
+      "role": "CPO核心LEADER",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "role": "光模块CONFIRM",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "300308",
+      "name": "中际旭创",
+      "role": "光模块高成交CONFIRM",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "601991",
+      "name": "大唐发电",
+      "role": "电力LEADER",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "role": "软件局部LEADER",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "role": "软件弱锚",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "688256",
+      "name": "寒武纪",
+      "role": "芯片弱锚",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "002685",
+      "name": "华东重机",
+      "role": "高换手弱锚",
+      "windvane_score": null,
+      "source": null
+    }
+  ],
+  "C": [],
+  "account_state": {
+    "complete": false,
+    "details_public": false,
+    "source": "PRIVATE_SERVER_ONLY"
+  },
+  "next_day_checks": [
+    "检查指数前30分钟是否延续承接，尤其关注科创50能否止跌。",
+    "核对涨停、炸板、跌停变化及高换手股兑现压力，不以单一涨停数量判断风险。",
+    "观察天孚通信、新易盛、中际旭创等CPO核心是否同步强于基准并出现回踩承接。",
+    "观察电力和汽车方向的高成交核心与情绪股能否同步，而非仅看涨停数量。",
+    "检查华胜天成、寒武纪等弱锚是否继续走弱，以及软件、芯片分歧是否扩大。",
+    "A1仅为质量观察池；账户未接入，A2保持为空。"
+  ],
+  "decision_state": {
+    "consensus": [
+      {
+        "type": "stock",
+        "code": "601991",
+        "name": "大唐发电",
+        "tier": "TIER_A",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
+      },
+      {
+        "type": "stock",
+        "code": "603236",
+        "name": "移远通信",
+        "tier": "TIER_A",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
+      }
+    ],
+    "disagreement": [
+      {
+        "type": "stock",
+        "code": "000158",
+        "name": "常山北明",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "000555",
+        "name": "神州信息",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "002384",
+        "name": "东山精密",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "002086",
+        "name": "东方海洋",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "603119",
+        "name": "浙江荣泰",
+        "summary": "多系统存在明显分歧，Reviewer=None"
+      }
+    ],
+    "uncertainty": []
+  },
+  "data_integrity": {
+    "market_baseline_complete": true,
+    "review_complete": true,
+    "account_complete": false,
+    "execution_baseline_complete": false,
+    "adapter_complete": true,
+    "public_sanitized": true,
+    "account_details_public": false,
+    "source": "PUBLIC_MORNING_SANITIZER_V1"
+  },
+  "source_versions": {
+    "final": "final-arbiter-v1.1",
+    "adapter": "morning-adapter-v1",
+    "sanitizer": "public-morning-sanitizer-v1"
+  }
+}

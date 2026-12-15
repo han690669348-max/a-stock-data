@@ -1,0 +1,418 @@
+{
+  "status": "SUCCESS",
+  "schema_version": "public-morning-baseline-1.0",
+  "morning_contract_version": "1.0",
+  "trade_date": "20261215",
+  "published_at": "2026-12-15T18:08:38.772516+08:00",
+  "market": {
+    "regime": "RISK_OFF",
+    "position_cap_pct": 0,
+    "source": "FINAL_ARBITER_V1_1"
+  },
+  "A1": [
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "tier": "TIER_A",
+      "score": 82,
+      "confidence": 70,
+      "theme": "专用设备制造业",
+      "trigger": "前30分钟相对指数及设备同伴保持强势，第一次回踩出现连续五分钟承接并重新向上。",
+      "invalidation": "回踩后持续失守昨日收盘，五分钟结构转为低点下移，且同板块核心同步走弱。",
+      "forbidden": "禁止高开后无承接追涨，或因昨日炸板后的快速冲高直接追价。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 557.7,
+          "source": "TUSHARE_DAILY_CLOSE@20261215"
+        },
+        "day_high": {
+          "value": 568.71,
+          "source": "intraday_structure.csv@20261215"
+        },
+        "day_low": {
+          "value": 508.28,
+          "source": "intraday_structure.csv@20261215"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "603986",
+      "name": "兆易创新",
+      "tier": "TIER_A",
+      "score": 75,
+      "confidence": 64,
+      "theme": "存储",
+      "trigger": "站稳或重新站回昨日收盘，第一次回踩获得五分钟承接，且存储核心由分化转为同步。",
+      "invalidation": "跌破昨日收盘后反抽失败，或存储高成交核心继续同步走弱。",
+      "forbidden": "禁止仅凭概念指数上涨或单次脉冲追价。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 221.32,
+          "source": "TUSHARE_DAILY_CLOSE@20261215"
+        },
+        "day_high": {
+          "value": 222.6,
+          "source": "intraday_structure.csv@20261215"
+        },
+        "day_low": {
+          "value": 213.7,
+          "source": "intraday_structure.csv@20261215"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    },
+    {
+      "code": "601127",
+      "name": "赛力斯",
+      "tier": "TIER_A",
+      "score": 68,
+      "confidence": 56,
+      "theme": "汽车制造",
+      "trigger": "若开板有充分换手，前30分钟保持相对强势，第一次回踩承接后重新向上，且汽车核心同步走强。",
+      "invalidation": "开板后持续走弱，不能重新站回昨日收盘，或汽车核心同步回落。",
+      "forbidden": "禁止封板时追排，禁止开板后无承接接力。",
+      "reference_prices": {
+        "previous_close": {
+          "value": 45.38,
+          "source": "TUSHARE_DAILY_CLOSE@20261215"
+        },
+        "day_high": {
+          "value": 45.38,
+          "source": "intraday_structure.csv@20261215"
+        },
+        "day_low": {
+          "value": 42.59,
+          "source": "intraday_structure.csv@20261215"
+        }
+      },
+      "provenance": {
+        "membership": "FINAL_ARBITER_V1_1",
+        "tier": "FINAL_ARBITER_V1_1",
+        "execution_conditions": "TERRA_V2_INHERITED",
+        "reference_prices": "PYTHON_VERIFIED"
+      }
+    }
+  ],
+  "A2": [],
+  "observe": [
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "000559",
+      "name": "万向钱潮",
+      "tier": "OBSERVE",
+      "reviewer_verdict": "DOWNGRADE"
+    },
+    {
+      "code": "600641",
+      "name": "先导基电",
+      "tier": "OBSERVE",
+      "reviewer_verdict": null
+    }
+  ],
+  "themes": {
+    "emotion": [
+      {
+        "rank": 1,
+        "name": "半导体",
+        "confidence": 80,
+        "thesis": "按供应商涨停行业分类，半导体短线情绪扩散最集中，但不等同于整个半导体交易主线已确认。",
+        "evidence": [
+          "半导体行业涨停5家",
+          "先导基电成交31.42亿元，首板期间炸板3次后回封",
+          "北方华创涨7.87%，盘中炸板1次"
+        ],
+        "risk": "分类口径与其他行业分类不完全一致；高成交核心冲高回落，次日存在兑现风险。"
+      },
+      {
+        "rank": 2,
+        "name": "汽车整车及零部件",
+        "confidence": 74,
+        "thesis": "整车与零部件均有涨停扩散，高成交个股形成局部呼应。",
+        "evidence": [
+          "汽车零部件涨停3家，乘用车涨停2家",
+          "万向钱潮首板未炸板，赛力斯首板炸板1次后回封",
+          "汽车零部件有3只进入炸板清单"
+        ],
+        "risk": "汽车制造业高成交样本上涨比例仅60%，强度和可持续性仍需确认。"
+      },
+      {
+        "rank": 3,
+        "name": "电机及自动化设备",
+        "confidence": 65,
+        "thesis": "电机与自动化设备存在多点涨停扩散，但高成交核心同步性尚未充分确认。",
+        "evidence": [
+          "电机行业涨停3家，自动化设备涨停2家",
+          "兆威机电未炸板，快克智能炸板1次后回封"
+        ],
+        "risk": "不能将相邻行业涨停直接合并认定为统一交易主线。"
+      }
+    ],
+    "trading": [
+      {
+        "rank": 1,
+        "name": "专用设备制造业",
+        "confidence": 61,
+        "thesis": "高成交设备核心与板块样本同步偏强，具备次日条件式交易验证价值；当前只是局部最有条件的方向，并非全面风险偏好修复。",
+        "evidence": [
+          "成交额Top100中的8只行业样本有7只上涨",
+          "北方华创与中微公司均为风向标领涨，五分钟结构均为回踩修复及趋势上行",
+          "两个结构信号样本日内相对强度均为正"
+        ],
+        "risk": "结构信号仅2只、状态置信度低；北方华创炸板且尾盘相对走弱，次日需验证承接而非追高。"
+      }
+    ],
+    "watch": [
+      {
+        "rank": 1,
+        "name": "光模块",
+        "confidence": 65,
+        "thesis": "高成交核心呈回踩修复和趋势上行，但个股涨跌及尾盘表现分化，暂不提升为确定交易主线。",
+        "evidence": [
+          "新易盛成交122.64亿元，收盘接近日高，日内及尾盘相对强度为正",
+          "三个高成交信号样本均为趋势上行，但仅两只收涨",
+          "光迅科技炸板并尾盘走弱，太辰光大跌"
+        ],
+        "risk": "核心冲高兑现及CPO内部弱股可能拖累板块；需观察核心能否同步承接。"
+      },
+      {
+        "rank": 2,
+        "name": "PCB",
+        "confidence": 60,
+        "thesis": "高成交核心均出现回踩修复，结构有所改善，但绝对涨幅和板块广度不足。",
+        "evidence": [
+          "三个高成交信号样本均为趋势上行、日内相对强度为正",
+          "东山精密收盘接近日高，沪电股份收跌0.409%"
+        ],
+        "risk": "样本仅3只，板块平均涨幅约0.26%，弱同步可能难以延续。"
+      },
+      {
+        "rank": 3,
+        "name": "汽车制造",
+        "confidence": 56,
+        "thesis": "赛力斯和万向钱潮形成局部强势呼应，需观察从涨停个股向更多高成交成员扩散。",
+        "evidence": [
+          "赛力斯与万向钱潮均涨停并具有日内相对强度",
+          "Top100行业样本5只中3只上涨"
+        ],
+        "risk": "结构信号仅2只，板块状态置信度低；涨停后买点与承接尚待验证。"
+      },
+      {
+        "rank": 4,
+        "name": "存储",
+        "confidence": 49,
+        "thesis": "兆易创新趋势修复且相对强势，但另一高成交信号成员偏弱。",
+        "evidence": [
+          "兆易创新收盘接近日高，日内相对强度为正",
+          "长鑫科技收跌并为弱风向标"
+        ],
+        "risk": "仅两个信号样本，内部同步性不足；辅助概念成员快照未验证当前有效性。"
+      }
+    ],
+    "weak": [
+      {
+        "rank": 1,
+        "name": "软件和信息技术服务",
+        "confidence": 89,
+        "thesis": "高成交核心同步走弱，行业状态为FADING，短线兑现明显。",
+        "evidence": [
+          "Top100行业样本10只中仅2只上涨，平均跌幅约4.54%",
+          "7个结构信号中6个为弱风向标，4个为趋势向下",
+          "常山北明跌停，华胜天成和拓维信息均收于日内低位附近"
+        ],
+        "risk": "尾盘局部反抽不代表板块结构修复，需观察跌停股是否止跌。"
+      },
+      {
+        "rank": 2,
+        "name": "通用设备制造业",
+        "confidence": 76,
+        "thesis": "高成交信号核心同步偏弱，与部分行业涨停扩散形成反差。",
+        "evidence": [
+          "冰山冷热跌停并收于日内最低",
+          "五洲新春冲高回落，尾盘相对走弱并收于日内低位附近",
+          "两个结构信号样本均为趋势向下和负日内相对强度"
+        ],
+        "risk": "行业结构信号仅2只，不能据此认定所有相关个股同步走弱。"
+      },
+      {
+        "rank": 3,
+        "name": "电气机械和器材制造业",
+        "confidence": 68,
+        "thesis": "中恒电气虽涨停，但高成交样本内部背离，不能代表行业整体转强。",
+        "evidence": [
+          "宁德时代尾盘走弱，九阳股份冲高回落并接近日内最低收盘",
+          "3个结构信号样本的日内相对强度均为负"
+        ],
+        "risk": "行业内部差异大，个别强势股可能继续独立表现。"
+      }
+    ]
+  },
+  "B": [
+    {
+      "code": "002371",
+      "name": "北方华创",
+      "role": "专用设备领涨风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "688012",
+      "name": "中微公司",
+      "role": "专用设备领涨风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "300502",
+      "name": "新易盛",
+      "role": "光模块高成交领涨风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "role": "光通信高波动确认风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "002384",
+      "name": "东山精密",
+      "role": "PCB领涨风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "601127",
+      "name": "赛力斯",
+      "role": "汽车制造领涨风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "role": "软件弱风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "role": "软件高成交弱风向标",
+      "windvane_score": null,
+      "source": null
+    },
+    {
+      "code": "603667",
+      "name": "五洲新春",
+      "role": "通用设备弱风向标",
+      "windvane_score": null,
+      "source": null
+    }
+  ],
+  "C": [],
+  "account_state": {
+    "complete": false,
+    "details_public": false,
+    "source": "PRIVATE_SERVER_ONLY"
+  },
+  "next_day_checks": [
+    "观察跌停数量、跌停股开板承接及炸板后反馈，确认亏钱效应是否收敛。",
+    "观察四大指数前30分钟及午后五分钟结构，尤其是反弹能否持续而非再度尾盘回落。",
+    "核验北方华创、中微公司是否同步承接，避免设备方向由强转分歧。",
+    "观察新易盛、光迅科技及其他光模块核心是否同步企稳，警惕高成交冲高兑现。",
+    "观察软件和通用设备弱风向标是否继续下探；若弱势扩散，降低执行意愿。",
+    "交易前确认个股实际换手和触发结构；账户未知，A1仅为观察池，总仓位上限不代表目标仓位。",
+    "保持防御，不新增风险敞口。"
+  ],
+  "decision_state": {
+    "consensus": [
+      {
+        "type": "stock",
+        "code": "002371",
+        "name": "北方华创",
+        "tier": "TIER_A",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
+      },
+      {
+        "type": "stock",
+        "code": "603986",
+        "name": "兆易创新",
+        "tier": "TIER_A",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
+      },
+      {
+        "type": "stock",
+        "code": "601127",
+        "name": "赛力斯",
+        "tier": "TIER_A",
+        "summary": "Rule与Researcher共同选择，Reviewer=KEEP_WITH_CAUTION"
+      }
+    ],
+    "disagreement": [
+      {
+        "type": "stock",
+        "code": "002384",
+        "name": "东山精密",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "002281",
+        "name": "光迅科技",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "000559",
+        "name": "万向钱潮",
+        "summary": "多系统存在明显分歧，Reviewer=DOWNGRADE"
+      },
+      {
+        "type": "stock",
+        "code": "600641",
+        "name": "先导基电",
+        "summary": "多系统存在明显分歧，Reviewer=None"
+      }
+    ],
+    "uncertainty": []
+  },
+  "data_integrity": {
+    "market_baseline_complete": true,
+    "review_complete": true,
+    "account_complete": false,
+    "execution_baseline_complete": false,
+    "adapter_complete": true,
+    "public_sanitized": true,
+    "account_details_public": false,
+    "source": "PUBLIC_MORNING_SANITIZER_V1"
+  },
+  "source_versions": {
+    "final": "final-arbiter-v1.1",
+    "adapter": "morning-adapter-v1",
+    "sanitizer": "public-morning-sanitizer-v1"
+  }
+}

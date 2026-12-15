@@ -1,52 +1,14 @@
 {
-  "trade_date": "20261214",
-  "market_regime": "NEUTRAL",
-  "max_total_position": 0.5,
+  "trade_date": "20261215",
+  "market_regime": "RISK_OFF",
+  "max_total_position": 0.3,
   "A1": [
     {
-      "股票代码": "601991",
-      "名称": "大唐发电",
-      "reference_close": 4.85,
-      "reference_high": 4.9,
-      "reference_low": 4.47,
-      "score": 13,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "000555",
-      "名称": "神州信息",
-      "reference_close": 15.0,
-      "reference_high": 15.44,
-      "reference_low": 13.38,
-      "score": 12,
-      "trigger": [
-        "次日开盘后不出现明显冲高回落",
-        "前30分钟相对对应指数保持强势",
-        "板块风向标不出现同步走弱",
-        "优先等待第一次回踩承接，而不是高开追涨"
-      ],
-      "invalidation": [
-        "跌破前一日低点且不能快速收回",
-        "出现TREND_DOWN结构",
-        "相对指数持续转弱"
-      ]
-    },
-    {
-      "股票代码": "002086",
-      "名称": "东方海洋",
-      "reference_close": 6.58,
-      "reference_high": 6.58,
-      "reference_low": 6.09,
+      "股票代码": "600641",
+      "名称": "先导基电",
+      "reference_close": 33.21,
+      "reference_high": 33.21,
+      "reference_low": 29.06,
       "score": 11,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -61,11 +23,11 @@
       ]
     },
     {
-      "股票代码": "603236",
-      "名称": "移远通信",
-      "reference_close": 81.94,
-      "reference_high": 81.99,
-      "reference_low": 76.93,
+      "股票代码": "002371",
+      "名称": "北方华创",
+      "reference_close": 557.7,
+      "reference_high": 568.71,
+      "reference_low": 508.28,
       "score": 11,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
@@ -80,12 +42,50 @@
       ]
     },
     {
-      "股票代码": "603119",
-      "名称": "浙江荣泰",
-      "reference_close": 56.24,
-      "reference_high": 56.24,
-      "reference_low": 52.11,
+      "股票代码": "601127",
+      "名称": "赛力斯",
+      "reference_close": 45.38,
+      "reference_high": 45.38,
+      "reference_low": 42.59,
+      "score": 11,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "603986",
+      "名称": "兆易创新",
+      "reference_close": 221.32,
+      "reference_high": 222.6,
+      "reference_low": 213.7,
       "score": 10,
+      "trigger": [
+        "次日开盘后不出现明显冲高回落",
+        "前30分钟相对对应指数保持强势",
+        "板块风向标不出现同步走弱",
+        "优先等待第一次回踩承接，而不是高开追涨"
+      ],
+      "invalidation": [
+        "跌破前一日低点且不能快速收回",
+        "出现TREND_DOWN结构",
+        "相对指数持续转弱"
+      ]
+    },
+    {
+      "股票代码": "000559",
+      "名称": "万向钱潮",
+      "reference_close": 12.09,
+      "reference_high": 12.09,
+      "reference_low": 10.75,
+      "score": 9,
       "trigger": [
         "次日开盘后不出现明显冲高回落",
         "前30分钟相对对应指数保持强势",
@@ -101,11 +101,30 @@
   ],
   "A2": [
     {
-      "股票代码": "002685",
-      "名称": "华东重机",
-      "reference_close": 10.29,
-      "reference_high": 10.73,
-      "reference_low": 9.8,
+      "股票代码": "002086",
+      "名称": "东方海洋",
+      "reference_close": 6.68,
+      "reference_high": 6.78,
+      "reference_low": 5.97,
+      "score": 9,
+      "trigger": [
+        "必须先出现从弱转强，而不是因为板块概念直接买入",
+        "前30分钟相对指数由负转正",
+        "重新站回前一日收盘附近并出现承接",
+        "对应主线核心风向标同步转强"
+      ],
+      "invalidation": [
+        "继续DAY_UNDERPERFORM",
+        "冲高再次形成SPIKE_FADE",
+        "板块核心风向标继续走弱"
+      ]
+    },
+    {
+      "股票代码": "600183",
+      "名称": "生益科技",
+      "reference_close": 63.82,
+      "reference_high": 64.73,
+      "reference_low": 61.8,
       "score": 6,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
@@ -120,12 +139,12 @@
       ]
     },
     {
-      "股票代码": "002642",
-      "名称": "荣联科技",
-      "reference_close": 13.82,
-      "reference_high": 15.11,
-      "reference_low": 12.8,
-      "score": 5,
+      "股票代码": "002463",
+      "名称": "沪电股份",
+      "reference_close": 77.83,
+      "reference_high": 78.73,
+      "reference_low": 75.5,
+      "score": 6,
       "trigger": [
         "必须先出现从弱转强，而不是因为板块概念直接买入",
         "前30分钟相对指数由负转正",
